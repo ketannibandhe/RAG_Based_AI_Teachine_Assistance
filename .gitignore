@@ -16,7 +16,7 @@ env/
 
 # Data
 videos/
-audio/
+audios/
 transcripts/
 chunks/
 embeddings/
