@@ -1,0 +1,79 @@
+{
+    "text": "Python has an integrated object oriented high level programming language which is used for dynamic cementing So, we can change it at run time Python design",
+    "segments": [
+        {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 6.0,
+            "text": "Python has an integrated object oriented high level programming language which is used for dynamic cementing",
+            "tokens": [
+                50364,
+                15329,
+                575,
+                364,
+                10919,
+                2657,
+                21841,
+                1090,
+                1496,
+                9410,
+                2856,
+                597,
+                307,
+                1143,
+                337,
+                8546,
+                19729,
+                278,
+                50664
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.7165960584368024,
+            "compression_ratio": 1.2916666666666667,
+            "no_speech_prob": 0.0006814649095758796
+        },
+        {
+            "id": 1,
+            "seek": 0,
+            "start": 6.0,
+            "end": 9.0,
+            "text": "So, we can change it at run time",
+            "tokens": [
+                50664,
+                407,
+                11,
+                321,
+                393,
+                1319,
+                309,
+                412,
+                1190,
+                565,
+                50814
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.7165960584368024,
+            "compression_ratio": 1.2916666666666667,
+            "no_speech_prob": 0.0006814649095758796
+        },
+        {
+            "id": 2,
+            "seek": 0,
+            "start": 9.0,
+            "end": 10.0,
+            "text": "Python design",
+            "tokens": [
+                50814,
+                15329,
+                1715,
+                50864
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.7165960584368024,
+            "compression_ratio": 1.2916666666666667,
+            "no_speech_prob": 0.0006814649095758796
+        }
+    ],
+    "language": "hi"
+}

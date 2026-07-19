@@ -1,0 +1,747 @@
+{
+    "text": " Jango is a free and open source, python based web framework. Jango was made in the fall of 2003, when Lawrence Word, Newspaper's developers Adrian and Simon used to use Python to make web applications. Adrian and Simon were the only ones who were responsible for maintaining Jango on their own. In 2005, Jango's first stable release was published. And in 2008, Jango Software Foundation was established. Which was responsible for maintaining Jango's community and Jango. Jango Software Foundation is a non-profit foundation. And in 2008, it was made to remove the burden of the developers by maintaining Jango alone. Jango is a wonderful framework based on the model view template architecture. There are Python functions in views which will render your template or any text. These views can take data from the model and HTML structure can be taken from the template. So the model view template architecture is a wonderful architecture. Jango's primary goal was to make data-driven, database-based web applications easy. In 2003, the developers struggled a lot to make applications. How to read the data from the database. There were different databases. At that time, Jango worked to make all these things Python. You can easily update the model in views with the help of Jango's ORM. Using Jango is very easy. You can use any database. And you can also change the database using Jango. If you are starting a bicycle today and want to go to the MongoDB tomorrow, then this process is very easy for Jango. Jango frameworks are very strong on the usability of components. On the plugability of components and overall project maintenance. It uses the dry principle very strongly. Dry means do not repeat yourself. You will write a code once and try to repeat at least a few things. Jango's biggest feature is built-in admin panel. You get a built-in admin panel which you can customize with your own will. This admin panel is very amazing. You can create, delete, update, and perform credit operations in it. All these operations are very easy. To do all these, you do not need to write any kind of logic or JavaScript. All these Jango projects are built-in. You can easily change your models, add new things. You can also view a very beautiful UI. Adrien, who was the initial developer of Jango, was a big fan of the guitarist named Jango. Jango was a Romanian guitarist who played guitar with a drum. Adrien was impressed by his guitar and became a big fan in 2003. At that time, he named this framework as the Romanian guitarist. Simon liked this idea and he accepted it. Today, we know Jango as a very strong python web framework. So, this was the brief history of Jango and how to use it. Now, let's go to the syntax and see how to use Jango. To make a Jango application, it is very important to install a python in your computer. You can install python in python.org and you can install Jango as a python package. Once you have installed Jango, you get a utility named Jango admin. You can use its start project command to make a project like this. Jango admin is a utility. Start project is a command for this utility. It tells you to make a new Jango project. The next argument is the name of your project. Jango project is going to be your name. Python server can be started in Jango. Python manage.py run server. manage.py is a utility through which you can run a wide variety of commands for a project. Run server is one of these commands and tells Jango to start the development server. As we know, Jango is based on the model view template. Models can be made in this way in Jango. Views are python based functions that decide which URL to deliver, which template to render, whether to send JSON or not. This shows you the view.py file. URLs.py file decides which URL to map from which view. This way you can make URL.py file in Jango. In Jango, a sample HTML template can be made like this. You can make Jango function based views and class based view. Function based view is shown in this way and class based view is shown in Jango. In example, URLs.py is given out of the box in Jango project. There are some comments like this to write your URL. In Jango, you can make forms in this way. You can use Jango forms to submit data and make the process of writing data in database very easy. You can split your Jango project into different apps. You can make one app like this and reuse Jango apps across Jango projects. You can use one application in more than one Jango project. These apps are totally customizable and pluggable which is a huge power of Jango. In Jango, there is a settings.py file in which you can configure multiple variables. You can change all these variables and configure your Jango project. A typical settings.py file looks like this. You can change it after the static folder. You can configure the templates in which you want to find Jango. Where are your templates? When you want to use which apps, you can configure apps like apps. You can also use which database in settings.py. The concept of migrations in Jango is that you can generate migrations. This means that you can write the things in the database. How the tables will be made. All this information is created. When you run the create migration command, then only this information is created. When you run the migrate command in pythonmanage.py, then you can write the actual database. You can visit Jango's admin interface and access it. You can log in using your credentials. To create a new super user, you can run pythonmanage.py. This command will create a new super user. You can create a new super user like this. You can send HTTP response codes in Jango. You can use 500, 401, redirection page code and all these things. You can redirect a simple page like this. There are many other miscellaneous features in Jango. I have covered the details in the Jango course. You can access it. I will link the cheat sheet in the description. All the courses and resources will be in the description. That's all for now. Thank you so much for watching this video. I will see you next time.",
+    "chunks": [
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 0.0,
+            "end": 3.66,
+            "text": " Jango is a free and open source, python based web framework."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 3.66,
+            "end": 7.0200000000000005,
+            "text": " Jango was made in the fall of 2003, when Lawrence Word,"
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 7.0200000000000005,
+            "end": 13.36,
+            "text": " Newspaper's developers Adrian and Simon used to use Python to make web applications."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 13.36,
+            "end": 18.580000000000002,
+            "text": " Adrian and Simon were the only ones who were responsible for maintaining Jango on their own."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 18.580000000000002,
+            "end": 22.6,
+            "text": " In 2005, Jango's first stable release was published."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 22.6,
+            "end": 27.02,
+            "text": " And in 2008, Jango Software Foundation was established."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 27.02,
+            "end": 32.22,
+            "text": " Which was responsible for maintaining Jango's community and Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 32.22,
+            "end": 36.14,
+            "text": " Jango Software Foundation is a non-profit foundation."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 36.14,
+            "end": 42.82,
+            "text": " And in 2008, it was made to remove the burden of the developers by maintaining Jango alone."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 42.82,
+            "end": 47.620000000000005,
+            "text": " Jango is a wonderful framework based on the model view template architecture."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 47.620000000000005,
+            "end": 53.739999999999995,
+            "text": " There are Python functions in views which will render your template or any text."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 53.74,
+            "end": 59.7,
+            "text": " These views can take data from the model and HTML structure can be taken from the template."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 59.7,
+            "end": 63.260000000000005,
+            "text": " So the model view template architecture is a wonderful architecture."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 63.260000000000005,
+            "end": 70.94,
+            "text": " Jango's primary goal was to make data-driven, database-based web applications easy."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 70.94,
+            "end": 76.1,
+            "text": " In 2003, the developers struggled a lot to make applications."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 76.1,
+            "end": 78.34,
+            "text": " How to read the data from the database."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 78.34,
+            "end": 80.26,
+            "text": " There were different databases."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 80.30000000000001,
+            "end": 85.94,
+            "text": " At that time, Jango worked to make all these things Python."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 85.94,
+            "end": 92.06,
+            "text": " You can easily update the model in views with the help of Jango's ORM."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 92.06,
+            "end": 94.02000000000001,
+            "text": " Using Jango is very easy."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 94.02000000000001,
+            "end": 96.22,
+            "text": " You can use any database."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 96.22,
+            "end": 100.34,
+            "text": " And you can also change the database using Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 100.34,
+            "end": 104.42,
+            "text": " If you are starting a bicycle today and want to go to the MongoDB tomorrow,"
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 104.42,
+            "end": 106.58000000000001,
+            "text": " then this process is very easy for Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 106.58,
+            "end": 110.26,
+            "text": " Jango frameworks are very strong on the usability of components."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 110.26,
+            "end": 115.22,
+            "text": " On the plugability of components and overall project maintenance."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 115.22,
+            "end": 119.17999999999999,
+            "text": " It uses the dry principle very strongly."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 119.17999999999999,
+            "end": 121.34,
+            "text": " Dry means do not repeat yourself."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 121.34,
+            "end": 126.06,
+            "text": " You will write a code once and try to repeat at least a few things."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 126.06,
+            "end": 128.9,
+            "text": " Jango's biggest feature is built-in admin panel."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 128.9,
+            "end": 134.1,
+            "text": " You get a built-in admin panel which you can customize with your own will."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 134.14,
+            "end": 136.34,
+            "text": " This admin panel is very amazing."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 136.34,
+            "end": 140.82,
+            "text": " You can create, delete, update, and perform credit operations in it."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 140.82,
+            "end": 143.34,
+            "text": " All these operations are very easy."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 143.34,
+            "end": 150.1,
+            "text": " To do all these, you do not need to write any kind of logic or JavaScript."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 150.1,
+            "end": 153.34,
+            "text": " All these Jango projects are built-in."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 153.34,
+            "end": 158.18,
+            "text": " You can easily change your models, add new things."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 158.18,
+            "end": 162.01999999999998,
+            "text": " You can also view a very beautiful UI."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 162.02,
+            "end": 164.94,
+            "text": " Adrien, who was the initial developer of Jango,"
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 164.94,
+            "end": 168.3,
+            "text": " was a big fan of the guitarist named Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 168.3,
+            "end": 172.18,
+            "text": " Jango was a Romanian guitarist who played guitar with a drum."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 172.18,
+            "end": 177.18,
+            "text": " Adrien was impressed by his guitar and became a big fan in 2003."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 177.18,
+            "end": 182.14000000000001,
+            "text": " At that time, he named this framework as the Romanian guitarist."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 182.14000000000001,
+            "end": 185.66000000000003,
+            "text": " Simon liked this idea and he accepted it."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 185.66000000000003,
+            "end": 190.9,
+            "text": " Today, we know Jango as a very strong python web framework."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 190.9,
+            "end": 194.98000000000002,
+            "text": " So, this was the brief history of Jango and how to use it."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 194.98000000000002,
+            "end": 200.18,
+            "text": " Now, let's go to the syntax and see how to use Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 200.18,
+            "end": 205.02,
+            "text": " To make a Jango application, it is very important to install a python in your computer."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 205.02,
+            "end": 215.46,
+            "text": " You can install python in python.org and you can install Jango as a python package."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 215.46,
+            "end": 220.42000000000002,
+            "text": " Once you have installed Jango, you get a utility named Jango admin."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 220.45999999999998,
+            "end": 225.17999999999998,
+            "text": " You can use its start project command to make a project like this."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 225.17999999999998,
+            "end": 227.54,
+            "text": " Jango admin is a utility."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 227.54,
+            "end": 230.66,
+            "text": " Start project is a command for this utility."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 230.66,
+            "end": 233.73999999999998,
+            "text": " It tells you to make a new Jango project."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 233.73999999999998,
+            "end": 238.01999999999998,
+            "text": " The next argument is the name of your project."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 238.01999999999998,
+            "end": 240.1,
+            "text": " Jango project is going to be your name."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 240.1,
+            "end": 243.98,
+            "text": " Python server can be started in Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 243.98,
+            "end": 246.17999999999998,
+            "text": " Python manage.py run server."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 246.26000000000002,
+            "end": 252.9,
+            "text": " manage.py is a utility through which you can run a wide variety of commands for a project."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 252.9,
+            "end": 259.78000000000003,
+            "text": " Run server is one of these commands and tells Jango to start the development server."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 259.78000000000003,
+            "end": 263.06,
+            "text": " As we know, Jango is based on the model view template."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 263.06,
+            "end": 266.22,
+            "text": " Models can be made in this way in Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 266.22,
+            "end": 274.1,
+            "text": " Views are python based functions that decide which URL to deliver, which template to render,"
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 274.1,
+            "end": 276.3,
+            "text": " whether to send JSON or not."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 276.3,
+            "end": 279.42,
+            "text": " This shows you the view.py file."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 279.42,
+            "end": 285.58000000000004,
+            "text": " URLs.py file decides which URL to map from which view."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 285.58000000000004,
+            "end": 289.34000000000003,
+            "text": " This way you can make URL.py file in Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 289.34000000000003,
+            "end": 293.66,
+            "text": " In Jango, a sample HTML template can be made like this."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 293.66,
+            "end": 298.66,
+            "text": " You can make Jango function based views and class based view."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 298.66,
+            "end": 305.18,
+            "text": " Function based view is shown in this way and class based view is shown in Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 305.18,
+            "end": 310.38000000000005,
+            "text": " In example, URLs.py is given out of the box in Jango project."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 310.38000000000005,
+            "end": 316.38,
+            "text": " There are some comments like this to write your URL."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 316.38,
+            "end": 319.26000000000005,
+            "text": " In Jango, you can make forms in this way."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 319.26,
+            "end": 328.7,
+            "text": " You can use Jango forms to submit data and make the process of writing data in database very easy."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 328.7,
+            "end": 332.26,
+            "text": " You can split your Jango project into different apps."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 332.26,
+            "end": 339.86,
+            "text": " You can make one app like this and reuse Jango apps across Jango projects."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 339.86,
+            "end": 344.06,
+            "text": " You can use one application in more than one Jango project."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 344.06,
+            "end": 349.26,
+            "text": " These apps are totally customizable and pluggable which is a huge power of Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 349.26,
+            "end": 355.26,
+            "text": " In Jango, there is a settings.py file in which you can configure multiple variables."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 355.26,
+            "end": 359.26,
+            "text": " You can change all these variables and configure your Jango project."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 359.26,
+            "end": 362.66,
+            "text": " A typical settings.py file looks like this."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 362.66,
+            "end": 365.86,
+            "text": " You can change it after the static folder."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 365.86,
+            "end": 370.46,
+            "text": " You can configure the templates in which you want to find Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 370.46,
+            "end": 372.46,
+            "text": " Where are your templates?"
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 372.46,
+            "end": 377.85999999999996,
+            "text": " When you want to use which apps, you can configure apps like apps."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 377.85999999999996,
+            "end": 382.65999999999997,
+            "text": " You can also use which database in settings.py."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 382.65999999999997,
+            "end": 387.65999999999997,
+            "text": " The concept of migrations in Jango is that you can generate migrations."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 387.65999999999997,
+            "end": 391.65999999999997,
+            "text": " This means that you can write the things in the database."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 391.65999999999997,
+            "end": 396.06,
+            "text": " How the tables will be made. All this information is created."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 396.06,
+            "end": 401.06,
+            "text": " When you run the create migration command, then only this information is created."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 401.06,
+            "end": 409.66,
+            "text": " When you run the migrate command in pythonmanage.py, then you can write the actual database."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 409.66,
+            "end": 415.26,
+            "text": " You can visit Jango's admin interface and access it."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 415.26,
+            "end": 418.66,
+            "text": " You can log in using your credentials."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 418.66,
+            "end": 424.66,
+            "text": " To create a new super user, you can run pythonmanage.py."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 424.66,
+            "end": 427.66,
+            "text": " This command will create a new super user."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 427.66,
+            "end": 431.06,
+            "text": " You can create a new super user like this."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 431.06,
+            "end": 434.86,
+            "text": " You can send HTTP response codes in Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 434.86,
+            "end": 440.26000000000005,
+            "text": " You can use 500, 401, redirection page code and all these things."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 440.26000000000005,
+            "end": 443.66,
+            "text": " You can redirect a simple page like this."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 443.66,
+            "end": 446.06,
+            "text": " There are many other miscellaneous features in Jango."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 446.06,
+            "end": 450.46000000000004,
+            "text": " I have covered the details in the Jango course. You can access it."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 450.46000000000004,
+            "end": 453.46000000000004,
+            "text": " I will link the cheat sheet in the description."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 453.46,
+            "end": 458.26,
+            "text": " All the courses and resources will be in the description."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 458.26,
+            "end": 460.26,
+            "text": " That's all for now."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 460.26,
+            "end": 462.26,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "009",
+            "title": "Django in 8 Minutes",
+            "start": 462.26,
+            "end": 465.26,
+            "text": " I will see you next time."
+        }
+    ]
+}

@@ -1,0 +1,1167 @@
+{
+    "text": " See, a statically typed evergreen language means that you can't change its data type on runtime. It is written that it maps very efficiently with the code typical machine instructions because of which it executes very fast on hardware. The localization of programming languages is a map of T.O.B index and in the top two languages of the C language, the C language is known as the top two indexes. Initially in 1960, Alvol, then in 1963, CPL and then in 1967, BCPL programming languages were established. C was made in between Bell Labs and Ken Thompson in 1972 and 1973. Its construction was done to make some utilities running in Linux. To understand C's development, you will have to go to the Sun in 1972 when the Unix operating system was being made. Unix was initially implemented in assembly language. Later, Unix was implemented in C language. Unix was the first operating system to be implemented in any other language other than assembly language. When Unix was implemented in assembly language, for this platform, Ken Thompson was looking for a very easy programming language to make some utilities. He tried to make a Fortran compiler but he discarded this idea. C language solved this problem to a very high level and then C language was developed from scratch. Even today, we know C language as a stable programming language. When C started becoming so popular, in 1989, NSI-C started standardizing the sequence. What is the standard now? For the same C code, different compilers were showing different behaviors. Which was a very problematic thing. For example, if you see this C code, it compiles in the turbo-C. But it produces errors by GCC. So, a standard was made that we will make compilers according to this standard so that the overall behavior is uniform for any source code. After this, a C-90 name was standard in 1990. A C-95 name was standard in 1995. In 2011, C-11 was developed by IOS. So that the behavior of C language is uniform. Dennis Richie was a wonderful person. In the computational complexity and program structure, he defended his PhD thesis in 1968. But he never got a degree. The reason for that was that he never got a hard copy of his thesis. Because of which, he never got an official degree. In 2020, Patrick Fisher, who was his supervisor and his family, the Computer History Museum, found his dissertation copy. Dennis Richie covered his entire life in computer programming and hardware. His death was after 7 days of Steve Jobs' death. Due to which, he was not getting much media coverage. When the creator of Linux, Linus Torwald, asked him if he would use any other language, except C language, to use operating systems, he replied in this way. He said that he never saw any programming language near the C language. The reason for this is that when he reads the code of C language, he gets clear of the corresponding assembly code and machine instructions. He said that he never saw any programming language near the C language. He said that if I see the code and see the assembly code and machine instruction, then that's all I care about. I don't want to take anything from it. Many people doubt that is C language not used? Is it only Python, Java, C++, JavaScript? All these are modern languages. So, the answer is no. Today, C language is used to make device drivers, as well as games. As soon as you press the button on your remote, you will want to see the people who are acting in front of you. And to program microcontroller chips, its use is still going on. So, this was the timeline of history of C and C language. Now, let's look at the syntax of C language like programming language. A typical C program's basic structure is shown like this. In C language, hash is included. S-T-D-I-O dot H is a preprocessive directive. This resolves in some other code, which is added to your compile time. In C language, the syntax to make comments is like this. You can write a single line comment like this in C language. And this is the way to write multi line comments in C language. Single line comment and multi line comment means whatever you write in your program, it will not be given as a machine instruction. It will be written only for the programmer and anyone who is reading the code. To read the variables, you can use some syntax like this. You can make a valid name for the data type, space, variable. You can follow some of these rules. Variable is like a container where you can store data. You can store some integer, some float, and some characters like this. You can make a character array and store strings, which we will do in a while. You can store any variable's address in the same language. And you can use pointers for that. If you write in star PTR, PTR is capable of storing an integer number's address. You can store an integer number's address like this. And you can de-reference that address like this so that you can know its value. To know the address of any variable, you can use Ampercent operator like this. And you will know its address. If you see any C program, its execution starts with the main function. The main function is here. And we can make our custom functions in C language. To make our custom C function, we can use some syntax like this. And we can call this function like this and see its output in the screen. To print in C language, we can use printf function. You can use scanf to take data as input in any variable. You can use scanf to take data as input in any variable. According to the circumstances, you can use if-else to execute the instructions. If-else's syntax is like this. You can put conditions in if, which are evaluated in true or false. Zero means false and one or any other number means true in C language. You can make an if-else ladder using this code. And you can execute your code according to the variable's value or any other situation. If-else's statement is like this. The syntax is like this. You can put a variable in the switch. And you can execute different instructions according to the values you want to test. To do anything repeatedly. For example, if I want to print from 1 to 1000 or print from 1 to 1 lakh numbers. I can use loops. For loop, while loop and do while loop. There are three types of loops in C language. The one loop syntax is like this. The one loop syntax is like this. And the one loop syntax is like this. Do while loop will be executed at least once. And then it will be executed according to the condition. In C language, you can make arrays. In which you can store multiple values of the same data type. In contiguous memory locations. You can make an integer array like this. Any element of an array here. Accessing any index is very fast. The reason is that the address of an array can be found with its base address. How far it is. And it can be accessed in a constant time. Because of which accessing an array takes a constant time. Using character arrays, you can make some strings like this. In the end, you append the null character of backslash 0. To show that this is the termination of the string. Using hash include string.h header file, you use all these string functions which are very useful. To make custom data types in C language, you can do some structures like this. Type def C language has a keyword which helps you to change the name of any data type. For example, if you use some type def structures like this, then you can easily make your custom data types. C language helps you to write DD in files. You can read and write files like this. To append files, you can use this syntax which can append any content in the files. I hope you liked the brief of C language. Do let me know in the comments whether I should make more videos like this. That's all for now. Thank you so much for watching this video. I will see you next time. Bye.",
+    "chunks": [
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 0.0,
+            "end": 6.8,
+            "text": " See, a statically typed evergreen language means that you can't change its data type on runtime."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 6.8,
+            "end": 11.52,
+            "text": " It is written that it maps very efficiently with the code typical machine instructions"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 11.52,
+            "end": 14.92,
+            "text": " because of which it executes very fast on hardware."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 14.92,
+            "end": 18.76,
+            "text": " The localization of programming languages is a map of T.O.B index"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 18.76,
+            "end": 25.72,
+            "text": " and in the top two languages of the C language, the C language is known as the top two indexes."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 25.72,
+            "end": 33.28,
+            "text": " Initially in 1960, Alvol, then in 1963, CPL and then in 1967, BCPL programming languages were established."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 33.28,
+            "end": 39.12,
+            "text": " C was made in between Bell Labs and Ken Thompson in 1972 and 1973."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 39.12,
+            "end": 43.480000000000004,
+            "text": " Its construction was done to make some utilities running in Linux."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 43.480000000000004,
+            "end": 48.76,
+            "text": " To understand C's development, you will have to go to the Sun in 1972"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 48.76,
+            "end": 51.480000000000004,
+            "text": " when the Unix operating system was being made."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 51.480000000000004,
+            "end": 54.44,
+            "text": " Unix was initially implemented in assembly language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 54.44,
+            "end": 57.28,
+            "text": " Later, Unix was implemented in C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 57.28,
+            "end": 63.519999999999996,
+            "text": " Unix was the first operating system to be implemented in any other language other than assembly language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 63.519999999999996,
+            "end": 66.12,
+            "text": " When Unix was implemented in assembly language,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 66.12,
+            "end": 73.8,
+            "text": " for this platform, Ken Thompson was looking for a very easy programming language to make some utilities."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 73.8,
+            "end": 79.08,
+            "text": " He tried to make a Fortran compiler but he discarded this idea."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 79.16,
+            "end": 85.44,
+            "text": " C language solved this problem to a very high level and then C language was developed from scratch."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 85.44,
+            "end": 90.64,
+            "text": " Even today, we know C language as a stable programming language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 90.64,
+            "end": 93.67999999999999,
+            "text": " When C started becoming so popular, in 1989,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 93.67999999999999,
+            "end": 96.92,
+            "text": " NSI-C started standardizing the sequence."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 96.92,
+            "end": 98.32,
+            "text": " What is the standard now?"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 98.32,
+            "end": 102.96,
+            "text": " For the same C code, different compilers were showing different behaviors."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 102.96,
+            "end": 104.84,
+            "text": " Which was a very problematic thing."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 104.84,
+            "end": 109.03999999999999,
+            "text": " For example, if you see this C code, it compiles in the turbo-C."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 109.04,
+            "end": 112.24000000000001,
+            "text": " But it produces errors by GCC."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 112.24000000000001,
+            "end": 117.12,
+            "text": " So, a standard was made that we will make compilers according to this standard"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 117.12,
+            "end": 121.32000000000001,
+            "text": " so that the overall behavior is uniform for any source code."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 121.32000000000001,
+            "end": 124.2,
+            "text": " After this, a C-90 name was standard in 1990."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 124.2,
+            "end": 127.36000000000001,
+            "text": " A C-95 name was standard in 1995."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 127.36000000000001,
+            "end": 132.04000000000002,
+            "text": " In 2011, C-11 was developed by IOS."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 132.04000000000002,
+            "end": 134.64000000000001,
+            "text": " So that the behavior of C language is uniform."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 134.64000000000001,
+            "end": 136.84,
+            "text": " Dennis Richie was a wonderful person."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 136.84,
+            "end": 139.72,
+            "text": " In the computational complexity and program structure,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 139.72,
+            "end": 143.12,
+            "text": " he defended his PhD thesis in 1968."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 143.12,
+            "end": 145.16,
+            "text": " But he never got a degree."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 145.16,
+            "end": 150.32,
+            "text": " The reason for that was that he never got a hard copy of his thesis."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 150.32,
+            "end": 152.48000000000002,
+            "text": " Because of which, he never got an official degree."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 152.48000000000002,
+            "end": 158.52,
+            "text": " In 2020, Patrick Fisher, who was his supervisor and his family,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 158.52,
+            "end": 162.84,
+            "text": " the Computer History Museum, found his dissertation copy."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 162.84,
+            "end": 168.44,
+            "text": " Dennis Richie covered his entire life in computer programming and hardware."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 168.44,
+            "end": 171.72,
+            "text": " His death was after 7 days of Steve Jobs' death."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 171.72,
+            "end": 175.68,
+            "text": " Due to which, he was not getting much media coverage."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 175.68,
+            "end": 179.16,
+            "text": " When the creator of Linux, Linus Torwald, asked him"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 179.16,
+            "end": 181.96,
+            "text": " if he would use any other language,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 181.96,
+            "end": 185.24,
+            "text": " except C language, to use operating systems,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 185.24,
+            "end": 187.0,
+            "text": " he replied in this way."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 187.0,
+            "end": 192.8,
+            "text": " He said that he never saw any programming language near the C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 192.8,
+            "end": 195.84,
+            "text": " The reason for this is that when he reads the code of C language,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 195.84,
+            "end": 199.52,
+            "text": " he gets clear of the corresponding assembly code"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 199.52,
+            "end": 201.92000000000002,
+            "text": " and machine instructions."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 201.92000000000002,
+            "end": 206.20000000000002,
+            "text": " He said that he never saw any programming language near the C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 206.20000000000002,
+            "end": 211.60000000000002,
+            "text": " He said that if I see the code and see the assembly code and machine instruction,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 211.60000000000002,
+            "end": 213.12,
+            "text": " then that's all I care about."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 213.12,
+            "end": 215.04000000000002,
+            "text": " I don't want to take anything from it."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 215.04000000000002,
+            "end": 218.24,
+            "text": " Many people doubt that is C language not used?"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 218.24,
+            "end": 221.60000000000002,
+            "text": " Is it only Python, Java, C++, JavaScript?"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 221.6,
+            "end": 223.4,
+            "text": " All these are modern languages."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 223.4,
+            "end": 225.04,
+            "text": " So, the answer is no."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 225.04,
+            "end": 228.44,
+            "text": " Today, C language is used to make device drivers,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 228.44,
+            "end": 230.35999999999999,
+            "text": " as well as games."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 230.35999999999999,
+            "end": 232.4,
+            "text": " As soon as you press the button on your remote,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 232.4,
+            "end": 236.12,
+            "text": " you will want to see the people who are acting in front of you."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 236.12,
+            "end": 238.76,
+            "text": " And to program microcontroller chips,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 238.76,
+            "end": 240.92,
+            "text": " its use is still going on."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 240.92,
+            "end": 244.07999999999998,
+            "text": " So, this was the timeline of history of C and C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 244.07999999999998,
+            "end": 248.2,
+            "text": " Now, let's look at the syntax of C language like programming language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 248.2,
+            "end": 251.72,
+            "text": " A typical C program's basic structure is shown like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 251.72,
+            "end": 253.88,
+            "text": " In C language, hash is included."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 253.88,
+            "end": 256.96,
+            "text": " S-T-D-I-O dot H is a preprocessive directive."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 256.96,
+            "end": 260.15999999999997,
+            "text": " This resolves in some other code,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 260.15999999999997,
+            "end": 262.92,
+            "text": " which is added to your compile time."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 262.92,
+            "end": 265.84,
+            "text": " In C language, the syntax to make comments is like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 265.84,
+            "end": 269.52,
+            "text": " You can write a single line comment like this in C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 269.52,
+            "end": 272.88,
+            "text": " And this is the way to write multi line comments in C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 272.88,
+            "end": 274.91999999999996,
+            "text": " Single line comment and multi line comment means"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 274.92,
+            "end": 276.92,
+            "text": " whatever you write in your program,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 276.92,
+            "end": 279.92,
+            "text": " it will not be given as a machine instruction."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 279.92,
+            "end": 284.84000000000003,
+            "text": " It will be written only for the programmer and anyone who is reading the code."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 284.84000000000003,
+            "end": 288.40000000000003,
+            "text": " To read the variables, you can use some syntax like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 288.40000000000003,
+            "end": 292.76,
+            "text": " You can make a valid name for the data type, space, variable."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 292.76,
+            "end": 295.92,
+            "text": " You can follow some of these rules."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 295.92,
+            "end": 298.92,
+            "text": " Variable is like a container where you can store data."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 298.92,
+            "end": 302.28000000000003,
+            "text": " You can store some integer, some float,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 302.28,
+            "end": 305.15999999999997,
+            "text": " and some characters like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 305.15999999999997,
+            "end": 308.44,
+            "text": " You can make a character array and store strings,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 308.44,
+            "end": 310.59999999999997,
+            "text": " which we will do in a while."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 310.59999999999997,
+            "end": 313.76,
+            "text": " You can store any variable's address in the same language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 313.76,
+            "end": 316.2,
+            "text": " And you can use pointers for that."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 316.2,
+            "end": 318.4,
+            "text": " If you write in star PTR,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 318.4,
+            "end": 322.84,
+            "text": " PTR is capable of storing an integer number's address."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 322.84,
+            "end": 325.96,
+            "text": " You can store an integer number's address like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 325.96,
+            "end": 329.2,
+            "text": " And you can de-reference that address like this"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 329.2,
+            "end": 331.28,
+            "text": " so that you can know its value."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 331.28,
+            "end": 333.28,
+            "text": " To know the address of any variable,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 333.28,
+            "end": 336.28,
+            "text": " you can use Ampercent operator like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 336.28,
+            "end": 338.28,
+            "text": " And you will know its address."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 338.28,
+            "end": 340.28,
+            "text": " If you see any C program,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 340.28,
+            "end": 342.28,
+            "text": " its execution starts with the main function."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 342.28,
+            "end": 344.28,
+            "text": " The main function is here."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 344.28,
+            "end": 347.28,
+            "text": " And we can make our custom functions in C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 347.28,
+            "end": 349.28,
+            "text": " To make our custom C function,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 349.28,
+            "end": 351.28,
+            "text": " we can use some syntax like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 351.28,
+            "end": 353.28,
+            "text": " And we can call this function like this"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 353.28,
+            "end": 356.28,
+            "text": " and see its output in the screen."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 356.28,
+            "end": 359.28,
+            "text": " To print in C language, we can use printf function."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 359.28,
+            "end": 363.28,
+            "text": " You can use scanf to take data as input in any variable."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 363.28,
+            "end": 365.28,
+            "text": " You can use scanf to take data as input in any variable."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 365.28,
+            "end": 367.28,
+            "text": " According to the circumstances,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 367.28,
+            "end": 371.28,
+            "text": " you can use if-else to execute the instructions."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 371.28,
+            "end": 373.28,
+            "text": " If-else's syntax is like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 373.28,
+            "end": 375.28,
+            "text": " You can put conditions in if,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 375.28,
+            "end": 377.28,
+            "text": " which are evaluated in true or false."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 377.28,
+            "end": 380.28,
+            "text": " Zero means false and one or any other number"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 380.28,
+            "end": 382.28,
+            "text": " means true in C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 382.28,
+            "end": 385.28,
+            "text": " You can make an if-else ladder using this code."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 385.28,
+            "end": 388.28,
+            "text": " And you can execute your code according to the variable's value"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 388.28,
+            "end": 391.28,
+            "text": " or any other situation."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 391.28,
+            "end": 393.28,
+            "text": " If-else's statement is like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 393.28,
+            "end": 395.28,
+            "text": " The syntax is like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 395.28,
+            "end": 397.28,
+            "text": " You can put a variable in the switch."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 397.28,
+            "end": 399.28,
+            "text": " And you can execute different instructions"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 399.28,
+            "end": 402.28,
+            "text": " according to the values you want to test."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 402.28,
+            "end": 404.28,
+            "text": " To do anything repeatedly."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 404.28,
+            "end": 406.28,
+            "text": " For example, if I want to print from 1 to 1000"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 406.28,
+            "end": 409.28,
+            "text": " or print from 1 to 1 lakh numbers."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 409.28,
+            "end": 411.28,
+            "text": " I can use loops."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 411.28,
+            "end": 413.28,
+            "text": " For loop, while loop and do while loop."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 413.28,
+            "end": 415.28,
+            "text": " There are three types of loops in C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 415.28,
+            "end": 417.28,
+            "text": " The one loop syntax is like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 417.28,
+            "end": 419.28,
+            "text": " The one loop syntax is like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 419.28,
+            "end": 421.28,
+            "text": " And the one loop syntax is like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 421.28,
+            "end": 424.28,
+            "text": " Do while loop will be executed at least once."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 424.28,
+            "end": 426.28,
+            "text": " And then it will be executed according to the condition."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 426.28,
+            "end": 428.28,
+            "text": " In C language, you can make arrays."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 428.28,
+            "end": 432.28,
+            "text": " In which you can store multiple values of the same data type."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 432.28,
+            "end": 434.28,
+            "text": " In contiguous memory locations."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 434.28,
+            "end": 437.28,
+            "text": " You can make an integer array like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 437.28,
+            "end": 440.28,
+            "text": " Any element of an array here."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 440.28,
+            "end": 443.28,
+            "text": " Accessing any index is very fast."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 443.28,
+            "end": 446.28,
+            "text": " The reason is that the address of an array"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 446.28,
+            "end": 449.28,
+            "text": " can be found with its base address."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 449.28,
+            "end": 450.28,
+            "text": " How far it is."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 450.28,
+            "end": 452.28,
+            "text": " And it can be accessed in a constant time."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 452.28,
+            "end": 455.28,
+            "text": " Because of which accessing an array takes a constant time."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 455.28,
+            "end": 458.28,
+            "text": " Using character arrays, you can make some strings like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 458.28,
+            "end": 463.28,
+            "text": " In the end, you append the null character of backslash 0."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 463.28,
+            "end": 466.28,
+            "text": " To show that this is the termination of the string."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 466.28,
+            "end": 469.28,
+            "text": " Using hash include string.h header file,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 469.28,
+            "end": 472.28,
+            "text": " you use all these string functions which are very useful."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 472.28,
+            "end": 475.28,
+            "text": " To make custom data types in C language,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 475.28,
+            "end": 477.28,
+            "text": " you can do some structures like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 477.28,
+            "end": 481.28,
+            "text": " Type def C language has a keyword which helps you"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 481.28,
+            "end": 483.28,
+            "text": " to change the name of any data type."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 483.28,
+            "end": 487.28,
+            "text": " For example, if you use some type def structures like this,"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 487.28,
+            "end": 492.28,
+            "text": " then you can easily make your custom data types."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 492.28,
+            "end": 495.28,
+            "text": " C language helps you to write DD in files."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 495.28,
+            "end": 500.28,
+            "text": " You can read and write files like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 500.28,
+            "end": 504.28,
+            "text": " To append files, you can use this syntax"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 504.28,
+            "end": 508.28,
+            "text": " which can append any content in the files."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 508.28,
+            "end": 512.28,
+            "text": " I hope you liked the brief of C language."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 512.28,
+            "end": 514.28,
+            "text": " Do let me know in the comments"
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 514.28,
+            "end": 516.28,
+            "text": " whether I should make more videos like this."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 516.28,
+            "end": 518.28,
+            "text": " That's all for now."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 518.28,
+            "end": 520.28,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 520.28,
+            "end": 523.28,
+            "text": " I will see you next time."
+        },
+        {
+            "number": "002",
+            "title": "C Language in 9 Minutes (in Hindi) ",
+            "start": 525.28,
+            "end": 527.28,
+            "text": " Bye."
+        }
+    ]
+}

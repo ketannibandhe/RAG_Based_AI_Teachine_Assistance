@@ -1,0 +1,1125 @@
+{
+    "text": " PHP is a general purpose scripting language that works in web development. It was originally made by Ramses Ledov in 1994. Ledov was a famous Danish-Canadian programmer at that time. PHP's mascot is an elephant which Vincent Pointhier designed in 1998. If you write PHP on paper, the letters that are written on it are made by an elephant. If you put an outline on it, then this was the idea of making PHP's logo an elephant. Along with time, there were many variations made by this mascot. Pointhier made the original variant and was accepted later. PHP's development started in 1994 when Ledov was writing some CGI programs for personal web programming. He used C programming language. He made these C programs to manage his personal homepage. He called it PHP, the language that makes your personal homepage. But he extended this work and named it PHP, the personal homepage. The same PHP that we know today as a famous programming language. After this, PHP's use was done to make simple dynamic web applications. Ledov made PHP's first version live in June 8, 1995. In this release, PHP's basic functionalities were already there. There were some tools for form handling. Like variables, PHP's syntax was there. And using this release, many web developers helped. Its simple, limited and consistent syntax increased its love for developers. And for PHP's people, a positive vibe started coming in which they started adopting PHP. And the evolution of PHP started to start faster. At that time, PHP's craze was very high. People used to see PHP as a backend development. The surprising thing is that Ledov never made PHP as a programming language. This was only because of its organic growth and popularity. PHP was so simple to use that people didn't want to go to other languages after using PHP. After PHP's great growth, Ledov once said, I don't know how to stop this growth. This is something that is growing in a positive direction. I never intended to make a programming language. Ledov's development team was founded in November 1997. Which was made to further develop PHP. As I told you, PHP was never a programming language. Because of this, there was a lot of inconsistency in the index. It was a lot of inconsistency in the function names. It was necessary for development team. And it was necessary for a standard that could be standardized. In 1997, Goodmonth started working on PHP 3. And it was released in 1998. In 22,000, PHP 4 was released. And its development continued for many years. This was a version of which updates, security patches were released. Developers started going. So that developers could feel confident. That the language they are working on is secure. It is being maintained. And there is a future to work on it. PHP 4 was based on Zend Engine. After that, PHP 5 was released. Which was the updated version of Zend Engine. It was based on that. From 1st July 2004, PHP 5 was started working. PHP 5 was also revolutionary. Because it had PDOs. That is, PHP data objects were present. It was a new feature at that time. And it was a very helpful feature. People were very excited about PHP 5. PHP 5's security updates stopped coming after 2018. PHP 6 had a unique experiment. Which was never released. Because of which PHP 6 never came. PHP 7 started developing between 2014 and 2015. And there was a debate between many developers. Should PHP 6 skip PHP 7? Or should we stick to PHP 6? Because PHP 6 was an experiment which never was released. Finally, PHP 8 was released in 2020. Which is a very stable version of PHP. Along with time, PHP's popularity started decreasing. Developers started criticizing it. That is why PHP 8 focused on substantial improvements. A JIT compiler was added. In PHP 8, all the features of the language. Which are added in a modern language. Because of this, PHP can be recommended today. I have used PHP on a personal level. Back in development, PHP was a language. Which I started writing. For back in development. And it was fun. And it was easy to use. When I used it for the first time. These were the time lines of PHP development. Now let's go to the PHP's syntax. And let's see how PHP has to be written in actual code. PHP can write a Hello World program like this. If you put this program in an HTML template. Then you will get to see some kind of output. There are comments in PHP. Comments means you can put any text in your PHP file. Which you want to execute. Not done by PHP. You will use single line comments to write in single line. Single line comments which will look like this. And you can use multi line comments. If you want to see your comments in multiple lines. Something like this. Variables are like containers. Which are used to store information. In PHP, variables can be made like this. String, sequence and characters. Which can be made like this in PHP. You can use integers and float numbers. And arithmetic operations can be made like this in PHP. If you want to print any variable information. In PHP, you can use wire dump function. Or you can print the entire information of your variable. Arrays can be made like this in PHP. In PHP, you can use conditional statements. If you can use it else. To resolve any condition and execute the code. You can do this in PHP like this. And in PHP, if you want to write an if-else ladder. Then it can be written like this. PHP supports switch statements. Which has some syntax like this. You can use for loops and while loops in PHP. Loops means if you want to do multiple times. Or loop, or repeat. Then you can do it with the help of for and while loops. In PHP, there is some syntax like this. And in PHP, there is some syntax like this. In PHP, there is a for each loop. With which you can iterate an array like this. And you can use some in PHP like this. There are some predefined variables in PHP. Like underscore global, dollar underscore post. Dollar underscore get. And you can use all these variables. I will show you the use table here. To keep the logic separate. You can use functions in PHP. The benefit of making functions in PHP is. You can use a block of code multiple times. Through the function call. The function is made in PHP like this. PHP is an object oriented programming language. In PHP, you can make objects through classes. Class is a blueprint. Which is used to make objects. And object is an instance of that class. Which is used to make that template. If the class is a template. Then the object is an instance of a blueprint. In PHP, the syntax of classes and objects. Something like this is shown. PHP is getting improved a lot. And it is evolving in a stable language. It is a simple to use, easy to use. Beginner friendly language. Which you can use for web development. I hope you liked this PHP video. And understood how to use PHP. And I hope you enjoyed listening to the history of PHP. That's all for now. Thank you so much for watching this video. And I will see you next time.",
+    "chunks": [
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 0.0,
+            "end": 4.36,
+            "text": " PHP is a general purpose scripting language that works in web development."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 4.36,
+            "end": 8.56,
+            "text": " It was originally made by Ramses Ledov in 1994."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 8.56,
+            "end": 12.36,
+            "text": " Ledov was a famous Danish-Canadian programmer at that time."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 12.36,
+            "end": 18.240000000000002,
+            "text": " PHP's mascot is an elephant which Vincent Pointhier designed in 1998."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 18.240000000000002,
+            "end": 22.400000000000002,
+            "text": " If you write PHP on paper, the letters that are written on it are made by an elephant."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 22.400000000000002,
+            "end": 27.52,
+            "text": " If you put an outline on it, then this was the idea of making PHP's logo an elephant."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 27.52,
+            "end": 31.439999999999998,
+            "text": " Along with time, there were many variations made by this mascot."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 31.439999999999998,
+            "end": 36.16,
+            "text": " Pointhier made the original variant and was accepted later."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 36.16,
+            "end": 43.519999999999996,
+            "text": " PHP's development started in 1994 when Ledov was writing some CGI programs for personal web programming."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 43.519999999999996,
+            "end": 45.68,
+            "text": " He used C programming language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 45.68,
+            "end": 50.120000000000005,
+            "text": " He made these C programs to manage his personal homepage."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 50.120000000000005,
+            "end": 55.0,
+            "text": " He called it PHP, the language that makes your personal homepage."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 55.0,
+            "end": 60.32,
+            "text": " But he extended this work and named it PHP, the personal homepage."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 60.32,
+            "end": 64.92,
+            "text": " The same PHP that we know today as a famous programming language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 64.92,
+            "end": 70.0,
+            "text": " After this, PHP's use was done to make simple dynamic web applications."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 70.0,
+            "end": 75.32,
+            "text": " Ledov made PHP's first version live in June 8, 1995."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 75.32,
+            "end": 79.44,
+            "text": " In this release, PHP's basic functionalities were already there."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 79.44,
+            "end": 81.68,
+            "text": " There were some tools for form handling."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 81.68,
+            "end": 84.0,
+            "text": " Like variables, PHP's syntax was there."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 84.0,
+            "end": 87.72000000000001,
+            "text": " And using this release, many web developers helped."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 87.72000000000001,
+            "end": 93.76,
+            "text": " Its simple, limited and consistent syntax increased its love for developers."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 93.76,
+            "end": 100.92000000000002,
+            "text": " And for PHP's people, a positive vibe started coming in which they started adopting PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 100.92000000000002,
+            "end": 104.4,
+            "text": " And the evolution of PHP started to start faster."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 104.4,
+            "end": 107.16000000000001,
+            "text": " At that time, PHP's craze was very high."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 107.16,
+            "end": 112.72,
+            "text": " People used to see PHP as a backend development."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 112.72,
+            "end": 120.08,
+            "text": " The surprising thing is that Ledov never made PHP as a programming language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 120.08,
+            "end": 124.52,
+            "text": " This was only because of its organic growth and popularity."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 124.52,
+            "end": 130.8,
+            "text": " PHP was so simple to use that people didn't want to go to other languages after using PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 130.8,
+            "end": 134.48,
+            "text": " After PHP's great growth, Ledov once said,"
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 134.48,
+            "end": 136.67999999999998,
+            "text": " I don't know how to stop this growth."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 136.67999999999998,
+            "end": 140.56,
+            "text": " This is something that is growing in a positive direction."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 140.56,
+            "end": 143.6,
+            "text": " I never intended to make a programming language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 143.6,
+            "end": 148.32,
+            "text": " Ledov's development team was founded in November 1997."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 148.32,
+            "end": 151.76,
+            "text": " Which was made to further develop PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 151.76,
+            "end": 156.39999999999998,
+            "text": " As I told you, PHP was never a programming language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 156.39999999999998,
+            "end": 159.56,
+            "text": " Because of this, there was a lot of inconsistency in the index."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 159.56,
+            "end": 161.92,
+            "text": " It was a lot of inconsistency in the function names."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 161.92,
+            "end": 164.23999999999998,
+            "text": " It was necessary for development team."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 164.23999999999998,
+            "end": 167.88,
+            "text": " And it was necessary for a standard that could be standardized."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 167.88,
+            "end": 172.27999999999997,
+            "text": " In 1997, Goodmonth started working on PHP 3."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 172.27999999999997,
+            "end": 174.48,
+            "text": " And it was released in 1998."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 174.48,
+            "end": 178.07999999999998,
+            "text": " In 22,000, PHP 4 was released."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 178.07999999999998,
+            "end": 180.51999999999998,
+            "text": " And its development continued for many years."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 180.51999999999998,
+            "end": 184.39999999999998,
+            "text": " This was a version of which updates, security patches were released."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 184.39999999999998,
+            "end": 185.83999999999997,
+            "text": " Developers started going."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 185.83999999999997,
+            "end": 187.92,
+            "text": " So that developers could feel confident."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 187.92,
+            "end": 190.83999999999997,
+            "text": " That the language they are working on is secure."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 190.83999999999997,
+            "end": 192.76,
+            "text": " It is being maintained."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 192.76,
+            "end": 195.23999999999998,
+            "text": " And there is a future to work on it."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 195.23999999999998,
+            "end": 197.64,
+            "text": " PHP 4 was based on Zend Engine."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 197.64,
+            "end": 199.23999999999998,
+            "text": " After that, PHP 5 was released."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 199.23999999999998,
+            "end": 202.51999999999998,
+            "text": " Which was the updated version of Zend Engine."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 202.51999999999998,
+            "end": 204.72,
+            "text": " It was based on that."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 204.72,
+            "end": 208.11999999999998,
+            "text": " From 1st July 2004, PHP 5 was started working."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 208.11999999999998,
+            "end": 210.64,
+            "text": " PHP 5 was also revolutionary."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 210.64,
+            "end": 211.92,
+            "text": " Because it had PDOs."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 211.92,
+            "end": 214.23999999999998,
+            "text": " That is, PHP data objects were present."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 214.23999999999998,
+            "end": 216.16,
+            "text": " It was a new feature at that time."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 216.16,
+            "end": 217.44,
+            "text": " And it was a very helpful feature."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 217.44,
+            "end": 220.04,
+            "text": " People were very excited about PHP 5."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 220.04,
+            "end": 224.12,
+            "text": " PHP 5's security updates stopped coming after 2018."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 224.12,
+            "end": 226.32,
+            "text": " PHP 6 had a unique experiment."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 226.32,
+            "end": 228.48,
+            "text": " Which was never released."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 228.48,
+            "end": 230.6,
+            "text": " Because of which PHP 6 never came."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 230.6,
+            "end": 234.12,
+            "text": " PHP 7 started developing between 2014 and 2015."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 234.12,
+            "end": 236.6,
+            "text": " And there was a debate between many developers."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 236.6,
+            "end": 241.84,
+            "text": " Should PHP 6 skip PHP 7?"
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 241.84,
+            "end": 243.88,
+            "text": " Or should we stick to PHP 6?"
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 243.88,
+            "end": 246.84,
+            "text": " Because PHP 6 was an experiment which never was released."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 246.88,
+            "end": 250.04,
+            "text": " Finally, PHP 8 was released in 2020."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 250.04,
+            "end": 253.44,
+            "text": " Which is a very stable version of PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 253.44,
+            "end": 256.28000000000003,
+            "text": " Along with time, PHP's popularity started decreasing."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 256.28000000000003,
+            "end": 258.92,
+            "text": " Developers started criticizing it."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 258.92,
+            "end": 263.08,
+            "text": " That is why PHP 8 focused on substantial improvements."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 263.08,
+            "end": 264.96,
+            "text": " A JIT compiler was added."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 264.96,
+            "end": 268.04,
+            "text": " In PHP 8, all the features of the language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 268.04,
+            "end": 271.16,
+            "text": " Which are added in a modern language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 271.16,
+            "end": 274.56,
+            "text": " Because of this, PHP can be recommended today."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 274.64,
+            "end": 278.36,
+            "text": " I have used PHP on a personal level."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 278.36,
+            "end": 280.88,
+            "text": " Back in development, PHP was a language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 280.88,
+            "end": 283.64,
+            "text": " Which I started writing."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 283.64,
+            "end": 285.2,
+            "text": " For back in development."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 285.2,
+            "end": 286.48,
+            "text": " And it was fun."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 286.48,
+            "end": 287.92,
+            "text": " And it was easy to use."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 287.92,
+            "end": 290.32,
+            "text": " When I used it for the first time."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 290.32,
+            "end": 293.4,
+            "text": " These were the time lines of PHP development."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 293.4,
+            "end": 295.6,
+            "text": " Now let's go to the PHP's syntax."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 295.6,
+            "end": 299.88,
+            "text": " And let's see how PHP has to be written in actual code."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 299.88,
+            "end": 303.68,
+            "text": " PHP can write a Hello World program like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 303.68,
+            "end": 308.36,
+            "text": " If you put this program in an HTML template."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 308.36,
+            "end": 311.24,
+            "text": " Then you will get to see some kind of output."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 311.24,
+            "end": 312.96,
+            "text": " There are comments in PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 312.96,
+            "end": 316.6,
+            "text": " Comments means you can put any text in your PHP file."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 316.6,
+            "end": 318.12,
+            "text": " Which you want to execute."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 318.12,
+            "end": 320.12,
+            "text": " Not done by PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 320.12,
+            "end": 322.56,
+            "text": " You will use single line comments to write in single line."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 322.56,
+            "end": 324.76,
+            "text": " Single line comments which will look like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 324.76,
+            "end": 327.6,
+            "text": " And you can use multi line comments."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 327.6,
+            "end": 330.24,
+            "text": " If you want to see your comments in multiple lines."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 330.24,
+            "end": 331.28000000000003,
+            "text": " Something like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 331.28,
+            "end": 333.0,
+            "text": " Variables are like containers."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 333.0,
+            "end": 335.91999999999996,
+            "text": " Which are used to store information."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 335.91999999999996,
+            "end": 339.44,
+            "text": " In PHP, variables can be made like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 339.44,
+            "end": 341.15999999999997,
+            "text": " String, sequence and characters."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 341.15999999999997,
+            "end": 344.0,
+            "text": " Which can be made like this in PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 344.0,
+            "end": 346.64,
+            "text": " You can use integers and float numbers."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 346.64,
+            "end": 350.91999999999996,
+            "text": " And arithmetic operations can be made like this in PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 350.91999999999996,
+            "end": 353.59999999999997,
+            "text": " If you want to print any variable information."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 353.59999999999997,
+            "end": 356.59999999999997,
+            "text": " In PHP, you can use wire dump function."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 356.6,
+            "end": 361.8,
+            "text": " Or you can print the entire information of your variable."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 361.8,
+            "end": 364.6,
+            "text": " Arrays can be made like this in PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 364.6,
+            "end": 367.68,
+            "text": " In PHP, you can use conditional statements."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 367.68,
+            "end": 369.6,
+            "text": " If you can use it else."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 369.6,
+            "end": 372.96000000000004,
+            "text": " To resolve any condition and execute the code."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 372.96000000000004,
+            "end": 375.84000000000003,
+            "text": " You can do this in PHP like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 375.84000000000003,
+            "end": 379.0,
+            "text": " And in PHP, if you want to write an if-else ladder."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 379.0,
+            "end": 381.6,
+            "text": " Then it can be written like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 381.6,
+            "end": 383.68,
+            "text": " PHP supports switch statements."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 383.68,
+            "end": 386.04,
+            "text": " Which has some syntax like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 386.04,
+            "end": 389.16,
+            "text": " You can use for loops and while loops in PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 389.16,
+            "end": 392.12,
+            "text": " Loops means if you want to do multiple times."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 392.12,
+            "end": 395.32,
+            "text": " Or loop, or repeat."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 395.32,
+            "end": 398.32000000000005,
+            "text": " Then you can do it with the help of for and while loops."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 398.32000000000005,
+            "end": 400.92,
+            "text": " In PHP, there is some syntax like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 400.92,
+            "end": 404.32000000000005,
+            "text": " And in PHP, there is some syntax like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 404.32000000000005,
+            "end": 406.88,
+            "text": " In PHP, there is a for each loop."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 406.88,
+            "end": 410.76,
+            "text": " With which you can iterate an array like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 410.76,
+            "end": 415.56,
+            "text": " And you can use some in PHP like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 415.6,
+            "end": 417.76,
+            "text": " There are some predefined variables in PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 417.76,
+            "end": 421.12,
+            "text": " Like underscore global, dollar underscore post."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 421.12,
+            "end": 422.8,
+            "text": " Dollar underscore get."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 422.8,
+            "end": 425.68,
+            "text": " And you can use all these variables."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 425.68,
+            "end": 429.28000000000003,
+            "text": " I will show you the use table here."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 429.28000000000003,
+            "end": 430.88,
+            "text": " To keep the logic separate."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 430.88,
+            "end": 433.28,
+            "text": " You can use functions in PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 433.28,
+            "end": 435.76,
+            "text": " The benefit of making functions in PHP is."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 435.76,
+            "end": 438.36,
+            "text": " You can use a block of code multiple times."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 438.36,
+            "end": 440.88,
+            "text": " Through the function call."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 440.88,
+            "end": 444.44,
+            "text": " The function is made in PHP like this."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 444.48,
+            "end": 446.76,
+            "text": " PHP is an object oriented programming language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 446.76,
+            "end": 450.04,
+            "text": " In PHP, you can make objects through classes."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 450.04,
+            "end": 451.6,
+            "text": " Class is a blueprint."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 451.6,
+            "end": 453.8,
+            "text": " Which is used to make objects."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 453.8,
+            "end": 456.6,
+            "text": " And object is an instance of that class."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 456.6,
+            "end": 460.16,
+            "text": " Which is used to make that template."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 460.16,
+            "end": 462.0,
+            "text": " If the class is a template."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 462.0,
+            "end": 466.28,
+            "text": " Then the object is an instance of a blueprint."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 466.28,
+            "end": 468.52,
+            "text": " In PHP, the syntax of classes and objects."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 468.52,
+            "end": 470.48,
+            "text": " Something like this is shown."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 470.48,
+            "end": 472.4,
+            "text": " PHP is getting improved a lot."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 472.44,
+            "end": 475.23999999999995,
+            "text": " And it is evolving in a stable language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 475.23999999999995,
+            "end": 477.35999999999996,
+            "text": " It is a simple to use, easy to use."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 477.35999999999996,
+            "end": 478.91999999999996,
+            "text": " Beginner friendly language."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 478.91999999999996,
+            "end": 482.28,
+            "text": " Which you can use for web development."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 482.28,
+            "end": 485.2,
+            "text": " I hope you liked this PHP video."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 485.2,
+            "end": 488.76,
+            "text": " And understood how to use PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 488.76,
+            "end": 492.56,
+            "text": " And I hope you enjoyed listening to the history of PHP."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 492.56,
+            "end": 494.28,
+            "text": " That's all for now."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 494.28,
+            "end": 496.15999999999997,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "012",
+            "title": "PHP in 8 Minutes",
+            "start": 496.15999999999997,
+            "end": 498.96,
+            "text": " And I will see you next time."
+        }
+    ]
+}

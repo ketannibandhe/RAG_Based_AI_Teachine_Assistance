@@ -1,0 +1,901 @@
+{
+    "text": " We all know that HTML is the language of the web. With HTML, the web pages structure is made. With CSS, it is styled. And with JavaScript, it adds logic. In 1989, Tim Berners-Lee established WWW. And in 1991, he made HTML. At that time, HTML was a very basic language in which the image tag was not even there. Basic language is also present in today's topic. In 1991, when programming language was evolving in different fields, Tim Berners-Lee thought that it is very important to make a language for web developers. And it is very important to make a standard. He further expanded the problem of web developers by giving full support to HTML. And he understood the problem of those who were developing the browser. He wanted from the heart that web development could be modernized in the world. And the problem of web developers and the problem of those who made the browser was solved. So, he started working on the versions of HTML from 1995 to 1997. The biggest problem at that time was that all the browsers said to the web developers that if you want to bring your website on our platform, then you will have to write your website according to the guidelines given by us. And this was a very cumbersome work for developers. Because developers want them to be able to support more browsers. And if they are not able to do this, then they will have to write different codes for different browsers. And this will become a cumbersome task for web developers. Tim Berners-Lee understood that this is a very big problem, especially for web developers. And those who want to make browsers, there is no small problem for them. Tim Berners-Lee's efforts were successful. In 1999, a committee was formed which made HTML 4.0 a standard. Now, if any web developer wants to make a website, then he can use the standard and make it without talking to the browser vendor. And if anyone wants to make a browser, then he can use this specification. HTML 4.0 is used by many people nowadays. However, the stable version of HTML today is 5.0. We all know this as HTML5. Some web developers still use HTML4 because it works perfectly in browsers. In 2000, a very interesting thing happened. W3C, the World Wide Web Consortium, was maintaining HTML and some members of the committee wanted to push HTML in the XML direction. Strict rules in the XML should be proposed in HTML and enforced in the HTML direction. And if they do this, then web developers will have to write websites in a strict way. And if they make a mistake, then they will be thrown into error. But this idea was rejected. And the reason for this was that this was neither in the favor of web developers, nor the web developers who are making websites were in the favor of their users. Think about it, you go to any website and because of a small mistake, you get to see an error that this is an undefined syntax or line number. This character is invalid. So how will you feel? The 1.0 and 2.0 of XHTML were released. But this idea was rejected after some time. And all the developers started working on HTML4.0 and HTML5.0. Then the development of HTML was going on from very strong to strong. And the further development timelines of HTML were reached on the screen. So this was some history and how HTML was not established. Now we will talk about the syntax of HTML and how you can use HTML to make your websites. To start any HTML page, we use HTML tag. Which we have to close in this way. HTML's boilerplate is something like this. And this boilerplate generates the utility of modern code editors and IDEs out of the box. There is a head tag in the HTML that you can add titles, scripts and CSS. Which you can style your document. The syntax of style and script tag is something like this. Most of the HTML tags are opened like this. And closing tags are something like this. But there are some tags in HTML that you don't have to close. Such tags are called self-closing tags. And they have some examples. HR tag, BR tag and IMG tag. The main content in your website is written in the body tag after parsing the code. If you want to write a text in HTML that you don't want to parse, you can write comments in HTML. Comments are written in HTML in this way. And if you have put this text on your website, then it will be ignored by the browser and not parsed. A fair warning is that if you write and source a view, you will get to see these comments. So, we should not put any password or secret in HTML comments. In HTML, you can write some headings like this. You have headings from H1 to H6. Which are given in a huge size. The syntax of using headings is something like this. After this, you can write paragraphs. If you want to write content on your website, the syntax of writing paragraphs is something like this. You can go from one page to the other page with the help of links. These links can be linked in your website or in a reference to another website. The syntax of using links is something like this through Anchor Tag. You can use the A tag and enter any website URL in the href or any page related URL in the same website. After clicking, you will reach that website. There are attributes in HTML that you can write something like this in a tag. Here you can see that Anchor Tag's target attribute tells you whether you want to open your website in a new tab or in the same window. This syntax helps you to open a new window in a new page. To style a tag, you can use the style attribute in this way. You can write CSS in it which will style your element. You can use the IMG tag to write images. You can display the image in the image tag in the same attribute. There is also an Alt attribute in the image tag which you can put in to describe your images. HR and BR are self-closing tags which can produce horizontal ruler and line break. You can use the ordered list or unordered list to represent any list in the HTML page. You can use the list item in any list. You can write the tag in a tabular form. For that, there are tables in HTML. The syntax of making tables in HTML is like this. The basic table in HTML is like this. Here, the tag of TR is table rows, the tag of TD is table data and the tag of TH is table heading. You can put forms in your HTML in this way or you can use the input tag. You can use text area to submit the forms to your user to take input of text, phone number or email id. You can use the buttons to submit these forms in this way. You can use checkbox and radio buttons in HTML5 in this way. HTML manipulates the formatting of your text to a certain extent. For example, if you see this code base, the expected output is quite different from the actual output. You can use pre-tax in your website to keep any text as it is. You can use code tags in any source code to write. You can use bold, italic, underline and many other text manipulations in the tags in HTML. You can use these types of tags in HTML. There are two types of elements in HTML. Inline elements and block elements. You can fit these elements in a particular line. For example, image tags, link tags and block level elements always start with new lines. The biggest example of block level element is the div tag which starts with new lines. You can add CSS to your HTML and style it. You can use ID and classes to target your elements. You can use many other selectors but the main use of ID and classes is used. To identify an element, we give an ID and to add an element to a class, you can give multiple elements to a class. So this was a brief about HTML. I have shown you most of the HTML syntax in this video. If you want to learn more about HTML, you can access my course from the description. I have taught you in-depth HTML with notes, cheat sheet and handwritten notes. So at least access my handwritten notes and cheat sheet. That's all for now. Thank you so much for watching this video and I will see you next time.",
+    "chunks": [
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 0.0,
+            "end": 3.42,
+            "text": " We all know that HTML is the language of the web."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 3.42,
+            "end": 6.58,
+            "text": " With HTML, the web pages structure is made."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 6.58,
+            "end": 8.76,
+            "text": " With CSS, it is styled."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 8.76,
+            "end": 11.76,
+            "text": " And with JavaScript, it adds logic."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 11.76,
+            "end": 15.56,
+            "text": " In 1989, Tim Berners-Lee established WWW."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 15.56,
+            "end": 17.96,
+            "text": " And in 1991, he made HTML."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 17.96,
+            "end": 22.04,
+            "text": " At that time, HTML was a very basic language in which the image tag was not even there."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 22.04,
+            "end": 24.2,
+            "text": " Basic language is also present in today's topic."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 24.2,
+            "end": 28.2,
+            "text": " In 1991, when programming language was evolving in different fields,"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 28.2,
+            "end": 33.36,
+            "text": " Tim Berners-Lee thought that it is very important to make a language for web developers."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 33.36,
+            "end": 35.56,
+            "text": " And it is very important to make a standard."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 35.56,
+            "end": 40.36,
+            "text": " He further expanded the problem of web developers by giving full support to HTML."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 40.36,
+            "end": 43.72,
+            "text": " And he understood the problem of those who were developing the browser."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 43.72,
+            "end": 47.68,
+            "text": " He wanted from the heart that web development could be modernized in the world."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 47.68,
+            "end": 51.76,
+            "text": " And the problem of web developers and the problem of those who made the browser was solved."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 51.76,
+            "end": 58.04,
+            "text": " So, he started working on the versions of HTML from 1995 to 1997."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 58.08,
+            "end": 63.04,
+            "text": " The biggest problem at that time was that all the browsers said to the web developers"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 63.04,
+            "end": 67.03999999999999,
+            "text": " that if you want to bring your website on our platform,"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 67.03999999999999,
+            "end": 71.72,
+            "text": " then you will have to write your website according to the guidelines given by us."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 71.72,
+            "end": 74.56,
+            "text": " And this was a very cumbersome work for developers."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 74.56,
+            "end": 78.56,
+            "text": " Because developers want them to be able to support more browsers."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 78.56,
+            "end": 84.56,
+            "text": " And if they are not able to do this, then they will have to write different codes for different browsers."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 84.56,
+            "end": 87.4,
+            "text": " And this will become a cumbersome task for web developers."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 87.44000000000001,
+            "end": 90.44000000000001,
+            "text": " Tim Berners-Lee understood that this is a very big problem,"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 90.44000000000001,
+            "end": 92.12,
+            "text": " especially for web developers."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 92.12,
+            "end": 94.60000000000001,
+            "text": " And those who want to make browsers,"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 94.60000000000001,
+            "end": 96.92,
+            "text": " there is no small problem for them."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 96.92,
+            "end": 99.52000000000001,
+            "text": " Tim Berners-Lee's efforts were successful."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 99.52000000000001,
+            "end": 105.48,
+            "text": " In 1999, a committee was formed which made HTML 4.0 a standard."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 105.48,
+            "end": 107.72,
+            "text": " Now, if any web developer wants to make a website,"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 107.72,
+            "end": 112.28,
+            "text": " then he can use the standard and make it without talking to the browser vendor."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 112.28,
+            "end": 116.4,
+            "text": " And if anyone wants to make a browser, then he can use this specification."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 116.4,
+            "end": 119.80000000000001,
+            "text": " HTML 4.0 is used by many people nowadays."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 119.80000000000001,
+            "end": 123.92,
+            "text": " However, the stable version of HTML today is 5.0."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 123.92,
+            "end": 126.48,
+            "text": " We all know this as HTML5."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 126.48,
+            "end": 131.0,
+            "text": " Some web developers still use HTML4 because it works perfectly in browsers."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 131.0,
+            "end": 133.32,
+            "text": " In 2000, a very interesting thing happened."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 133.32,
+            "end": 136.08,
+            "text": " W3C, the World Wide Web Consortium,"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 136.08,
+            "end": 142.56,
+            "text": " was maintaining HTML and some members of the committee wanted to push HTML in the XML direction."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 142.56,
+            "end": 147.88,
+            "text": " Strict rules in the XML should be proposed in HTML and enforced in the HTML direction."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 147.88,
+            "end": 153.72,
+            "text": " And if they do this, then web developers will have to write websites in a strict way."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 153.72,
+            "end": 157.12,
+            "text": " And if they make a mistake, then they will be thrown into error."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 157.12,
+            "end": 158.96,
+            "text": " But this idea was rejected."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 158.96,
+            "end": 163.04,
+            "text": " And the reason for this was that this was neither in the favor of web developers,"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 163.04,
+            "end": 166.64000000000001,
+            "text": " nor the web developers who are making websites were in the favor of their users."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 166.64000000000001,
+            "end": 170.44,
+            "text": " Think about it, you go to any website and because of a small mistake,"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 170.52,
+            "end": 174.92,
+            "text": " you get to see an error that this is an undefined syntax or line number."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 174.92,
+            "end": 176.6,
+            "text": " This character is invalid."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 176.6,
+            "end": 177.64,
+            "text": " So how will you feel?"
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 177.64,
+            "end": 181.88,
+            "text": " The 1.0 and 2.0 of XHTML were released."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 181.88,
+            "end": 184.32,
+            "text": " But this idea was rejected after some time."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 184.32,
+            "end": 190.16,
+            "text": " And all the developers started working on HTML4.0 and HTML5.0."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 190.16,
+            "end": 193.44,
+            "text": " Then the development of HTML was going on from very strong to strong."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 193.44,
+            "end": 197.4,
+            "text": " And the further development timelines of HTML were reached on the screen."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 197.4,
+            "end": 201.48000000000002,
+            "text": " So this was some history and how HTML was not established."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 201.48000000000002,
+            "end": 207.44,
+            "text": " Now we will talk about the syntax of HTML and how you can use HTML to make your websites."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 207.44,
+            "end": 211.64000000000001,
+            "text": " To start any HTML page, we use HTML tag."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 211.64000000000001,
+            "end": 214.28,
+            "text": " Which we have to close in this way."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 214.28,
+            "end": 217.32,
+            "text": " HTML's boilerplate is something like this."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 217.32,
+            "end": 223.6,
+            "text": " And this boilerplate generates the utility of modern code editors and IDEs out of the box."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 223.6,
+            "end": 230.68,
+            "text": " There is a head tag in the HTML that you can add titles, scripts and CSS."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 230.68,
+            "end": 233.44,
+            "text": " Which you can style your document."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 233.44,
+            "end": 236.48,
+            "text": " The syntax of style and script tag is something like this."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 236.48,
+            "end": 240.32,
+            "text": " Most of the HTML tags are opened like this."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 240.32,
+            "end": 242.35999999999999,
+            "text": " And closing tags are something like this."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 242.35999999999999,
+            "end": 247.2,
+            "text": " But there are some tags in HTML that you don't have to close."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 247.2,
+            "end": 249.64,
+            "text": " Such tags are called self-closing tags."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 249.64,
+            "end": 250.84,
+            "text": " And they have some examples."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 250.84,
+            "end": 253.4,
+            "text": " HR tag, BR tag and IMG tag."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 253.4,
+            "end": 259.12,
+            "text": " The main content in your website is written in the body tag after parsing the code."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 259.12,
+            "end": 266.76,
+            "text": " If you want to write a text in HTML that you don't want to parse, you can write comments in HTML."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 266.76,
+            "end": 269.28000000000003,
+            "text": " Comments are written in HTML in this way."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 269.28000000000003,
+            "end": 275.4,
+            "text": " And if you have put this text on your website, then it will be ignored by the browser and not parsed."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 275.4,
+            "end": 281.08,
+            "text": " A fair warning is that if you write and source a view, you will get to see these comments."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 281.15999999999997,
+            "end": 285.71999999999997,
+            "text": " So, we should not put any password or secret in HTML comments."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 285.71999999999997,
+            "end": 288.64,
+            "text": " In HTML, you can write some headings like this."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 288.64,
+            "end": 291.64,
+            "text": " You have headings from H1 to H6."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 291.64,
+            "end": 294.03999999999996,
+            "text": " Which are given in a huge size."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 294.03999999999996,
+            "end": 296.47999999999996,
+            "text": " The syntax of using headings is something like this."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 296.47999999999996,
+            "end": 298.24,
+            "text": " After this, you can write paragraphs."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 298.24,
+            "end": 303.52,
+            "text": " If you want to write content on your website, the syntax of writing paragraphs is something like this."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 303.52,
+            "end": 306.88,
+            "text": " You can go from one page to the other page with the help of links."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 306.88,
+            "end": 312.32,
+            "text": " These links can be linked in your website or in a reference to another website."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 312.32,
+            "end": 316.0,
+            "text": " The syntax of using links is something like this through Anchor Tag."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 316.0,
+            "end": 323.48,
+            "text": " You can use the A tag and enter any website URL in the href or any page related URL in the same website."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 323.48,
+            "end": 326.71999999999997,
+            "text": " After clicking, you will reach that website."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 326.71999999999997,
+            "end": 331.64,
+            "text": " There are attributes in HTML that you can write something like this in a tag."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 331.71999999999997,
+            "end": 341.52,
+            "text": " Here you can see that Anchor Tag's target attribute tells you whether you want to open your website in a new tab or in the same window."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 341.52,
+            "end": 345.68,
+            "text": " This syntax helps you to open a new window in a new page."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 345.68,
+            "end": 350.32,
+            "text": " To style a tag, you can use the style attribute in this way."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 350.32,
+            "end": 354.47999999999996,
+            "text": " You can write CSS in it which will style your element."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 354.47999999999996,
+            "end": 357.47999999999996,
+            "text": " You can use the IMG tag to write images."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 357.48,
+            "end": 363.44,
+            "text": " You can display the image in the image tag in the same attribute."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 363.44,
+            "end": 368.64000000000004,
+            "text": " There is also an Alt attribute in the image tag which you can put in to describe your images."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 368.64000000000004,
+            "end": 375.24,
+            "text": " HR and BR are self-closing tags which can produce horizontal ruler and line break."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 375.24,
+            "end": 381.32,
+            "text": " You can use the ordered list or unordered list to represent any list in the HTML page."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 381.32,
+            "end": 389.88,
+            "text": " You can use the list item in any list."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 389.88,
+            "end": 395.44,
+            "text": " You can write the tag in a tabular form."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 395.44,
+            "end": 397.88,
+            "text": " For that, there are tables in HTML."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 397.88,
+            "end": 400.71999999999997,
+            "text": " The syntax of making tables in HTML is like this."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 400.71999999999997,
+            "end": 404.4,
+            "text": " The basic table in HTML is like this."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 404.4,
+            "end": 411.0,
+            "text": " Here, the tag of TR is table rows, the tag of TD is table data and the tag of TH is table heading."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 411.0,
+            "end": 416.08,
+            "text": " You can put forms in your HTML in this way or you can use the input tag."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 416.08,
+            "end": 424.32,
+            "text": " You can use text area to submit the forms to your user to take input of text, phone number or email id."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 424.32,
+            "end": 429.04,
+            "text": " You can use the buttons to submit these forms in this way."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 429.04,
+            "end": 433.92,
+            "text": " You can use checkbox and radio buttons in HTML5 in this way."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 433.92,
+            "end": 437.72,
+            "text": " HTML manipulates the formatting of your text to a certain extent."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 437.8,
+            "end": 443.44000000000005,
+            "text": " For example, if you see this code base, the expected output is quite different from the actual output."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 443.44000000000005,
+            "end": 449.32000000000005,
+            "text": " You can use pre-tax in your website to keep any text as it is."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 449.32000000000005,
+            "end": 453.44000000000005,
+            "text": " You can use code tags in any source code to write."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 453.44000000000005,
+            "end": 460.20000000000005,
+            "text": " You can use bold, italic, underline and many other text manipulations in the tags in HTML."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 460.20000000000005,
+            "end": 463.08000000000004,
+            "text": " You can use these types of tags in HTML."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 463.08000000000004,
+            "end": 465.24,
+            "text": " There are two types of elements in HTML."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 465.24,
+            "end": 467.12,
+            "text": " Inline elements and block elements."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 467.12,
+            "end": 470.84000000000003,
+            "text": " You can fit these elements in a particular line."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 470.84000000000003,
+            "end": 475.92,
+            "text": " For example, image tags, link tags and block level elements always start with new lines."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 475.92,
+            "end": 481.28000000000003,
+            "text": " The biggest example of block level element is the div tag which starts with new lines."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 481.28000000000003,
+            "end": 484.88,
+            "text": " You can add CSS to your HTML and style it."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 484.88,
+            "end": 489.68,
+            "text": " You can use ID and classes to target your elements."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 489.68,
+            "end": 494.76,
+            "text": " You can use many other selectors but the main use of ID and classes is used."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 494.76,
+            "end": 503.28,
+            "text": " To identify an element, we give an ID and to add an element to a class, you can give multiple elements to a class."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 503.28,
+            "end": 505.32,
+            "text": " So this was a brief about HTML."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 505.32,
+            "end": 509.59999999999997,
+            "text": " I have shown you most of the HTML syntax in this video."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 509.59999999999997,
+            "end": 514.3199999999999,
+            "text": " If you want to learn more about HTML, you can access my course from the description."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 514.3199999999999,
+            "end": 521.16,
+            "text": " I have taught you in-depth HTML with notes, cheat sheet and handwritten notes."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 521.16,
+            "end": 524.9599999999999,
+            "text": " So at least access my handwritten notes and cheat sheet."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 524.9599999999999,
+            "end": 526.64,
+            "text": " That's all for now."
+        },
+        {
+            "number": "005",
+            "title": "HTML in 9 Minutes (in Hindi)",
+            "start": 526.64,
+            "end": 531.1999999999999,
+            "text": " Thank you so much for watching this video and I will see you next time."
+        }
+    ]
+}

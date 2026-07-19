@@ -1,0 +1,1342 @@
+{
+    "text": " JavaScript is a just-in-time-compiled language which was made in 1995 by Brandon Ike. At that time, he wanted to go by the name of Mocha and JavaScript is considered to be the most popular programming language in the world. In every browser, there is a JavaScript engine which is responsible for running JavaScript in that browser. JavaScript is one of the world-wide web technologies like HTML and CSS. Before JavaScript came, web pages were static but as the JavaScript is introduced in any website, the client-side logic is enabled and you can interact with those websites very well. Over 97% of the websites use JavaScript on the client-side. Before JavaScript came, the websites were static. And Brandon Ike had understood this very well that it is very important to introduce a language like JavaScript to the client-side in the browser. That's why he started working with Netscape to work with JavaScript. In 1995, Microsoft was fighting with the browser with Netscape. Netscape said to use Netscape Navigator and Microsoft always said to use Internet Explorer. It was different that Internet Explorer was so defamed that it had to make the Edge of Microsoft. Allegations are that Microsoft started working with the standard of JavaScript by reverse-engineering Netscape. But in 1997, the first version of ECMA was released. ECMA or ACMIC standard ensures that all the run-times of JavaScript are predictable. This will give the same code in different browsers with a similar behavior. The extension of JavaScript is not .js, its extension is .mjs and .cjs. The name of the JavaScript beta release was called LifeScript. But finally, JavaScript was given its name. The reason for this was that Netscape was a big supporter of Java. Netscape named this language as JavaScript to market Java. At that time, Java was a trending programming language. Brandon Icke thought that Netscape's marketing ploy is named as Java in the name of popular programming language. But finally, it was named JavaScript. And yes, it still confuses programmers. Java and JavaScript are absolutely different programming languages. In 2009, a very amazing thing happened. Ryan Dalek, in C++ program, put a JavaScript engine called Chrome V8. Now, JavaScript can only be run outside the browser not only on the client-side and browser. This is the way Node.js was established. Node.js has become a popular runtime. And in many other run-times, JavaScript can be run outside of browsers. This is how JavaScript was used outside the browser. And in 2018, Node.js started using millions of developers. Not only that, the NPMN Node package manager holds the most packages in the world. A new version of JavaScript was introduced in 2015. It was a major change. It was known as ES6. And it introduced major syntactical changes. Some of them were ES6 modules, iterators, for-off loops, Python-style generators, letter-const keywords, promises, template-rittles, etc. So, this was the history of JavaScript. Now, let's move on to the syntax. Let's take a closer look at the syntax of JavaScript. To lock JavaScript in browsers, a console is provided. In this console, there are errors, warnings, and custom messages printed. To print anything in the browser, you can use console.lock. Comments are text-based, which are not parsed by JavaScript. This is not considered by a valid code. In JavaScript, the syntax of writing a single line comment is like this. And the syntax of writing a multi-line comment is like this. You can declare variables using the var, let, and const keyword. If you use the var keyword, then you can redeclare the variables. You can change the variables. If you use let, then you can't redeclare the variables. But you can update the variables like var. But if you use const, then it's a constant. You can't update the variable and you can't redeclare it. Another difference between let and var is that var initializes the initial value of the variable. But let initializes the initial value of the variable. You can use arithmetic operators in JavaScript. There are two types of data types in JavaScript. Primitive values and objects. Primitive values are immutable data which is at the lowest level of this language. There are seven primitive data types in JavaScript which are present on the screen. In JavaScript, you can create objects in which you can write key value pairs. And in the object, the syntax of accessing the keys is like this. You can change an object. You can use this type of syntax. And you can print an object. Using this type of syntax. You can create nested objects. You can put an object in the object. Using this type of syntax. You can use if else conditionals in JavaScript. You can put a condition in if which is true or false. If it is true, the code will be executed. If it is false, the code will be executed in else. If else, the syntax of writing is like this. And if else, something can be written in JavaScript. In JavaScript, there are switch case statements like conditionals. Which are effective in running some cases based on a variable key value. The switch case syntax is like this in JavaScript. There are many types of loops in JavaScript. There are for loops. There are for each loops. There are for off loops. There are do while loops and while loops. The syntax of for loop is like this. The syntax of for each loop is like this. And the syntax of for off loop is like this in JavaScript. Something can be made like this in JavaScript. And do while loop can be written in JavaScript like this. You can write functions in JavaScript to separate your logic. By using some of these syntaxes. These functions can be called like this. There is a concept of arrow functions in JavaScript. In which you can write functions in JavaScript. This is a very convenient syntax function. And along with that, there are some differences in normal JavaScript function. There are events in JavaScript which can be listened. Like if the user clicks on any element. Or if a user is defined by a custom event. You can write some code in JavaScript. Which will be executed. In this code, you can see that if you click on the button. Then it will print on the console. Happy birthday. You can make strings in JavaScript for this syntax. The important method of strings. And their uses are on your screen. You can use template literals in JavaScript. You can embed variables in a string. The syntax of template literals is like this. You can see that you can print the variable directly in a string. There are some methods of numbers in JavaScript. Which are on your screen. To make a collection of elements. You can use an array. Which is something like this. There are some important methods of array. Which are on your screen. There is a date object in JavaScript. Which helps you to represent the date. You can use the date object like this. You can find out from the help of JavaScript type of operator. What is the type of variable. The syntax of type of operator is something like this. There is a concept of hosting in JavaScript. In which the interpreter, variables, classes and functions. At the top of the code. Move it. This work is done by the interpreter code execution. JavaScript is an object oriented programming language. You can make classes in JavaScript. You can invoke the constructor like this. And you can do inheritance in JavaScript like this. In JavaScript, there is a disk keyword. Which is used to reference the current object. If you write something in the class. Then you are talking about the object from this. Which is being made right now. So this was the syntax of JavaScript. I hope you have learned a lot from this video about JavaScript. I have made many courses on this channel. Along with that. I will give you a JavaScript cheat sheet in the description. That's all for now. Thank you so much for watching this video. And I will see you next time.",
+    "chunks": [
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 0.0,
+            "end": 2.82,
+            "text": " JavaScript is a just-in-time-compiled language"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 2.82,
+            "end": 6.38,
+            "text": " which was made in 1995 by Brandon Ike."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 6.38,
+            "end": 8.66,
+            "text": " At that time, he wanted to go by the name of Mocha"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 8.66,
+            "end": 12.96,
+            "text": " and JavaScript is considered to be the most popular programming language in the world."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 12.96,
+            "end": 15.08,
+            "text": " In every browser, there is a JavaScript engine"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 15.08,
+            "end": 19.34,
+            "text": " which is responsible for running JavaScript in that browser."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 19.34,
+            "end": 23.7,
+            "text": " JavaScript is one of the world-wide web technologies like HTML and CSS."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 23.7,
+            "end": 26.5,
+            "text": " Before JavaScript came, web pages were static"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 26.5,
+            "end": 29.96,
+            "text": " but as the JavaScript is introduced in any website,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 29.96,
+            "end": 31.88,
+            "text": " the client-side logic is enabled"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 31.88,
+            "end": 35.6,
+            "text": " and you can interact with those websites very well."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 35.6,
+            "end": 40.0,
+            "text": " Over 97% of the websites use JavaScript on the client-side."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 40.0,
+            "end": 43.36,
+            "text": " Before JavaScript came, the websites were static."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 43.36,
+            "end": 46.400000000000006,
+            "text": " And Brandon Ike had understood this very well"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 46.400000000000006,
+            "end": 52.08,
+            "text": " that it is very important to introduce a language like JavaScript to the client-side in the browser."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 52.08,
+            "end": 56.32,
+            "text": " That's why he started working with Netscape to work with JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 56.32,
+            "end": 60.56,
+            "text": " In 1995, Microsoft was fighting with the browser with Netscape."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 60.56,
+            "end": 63.36,
+            "text": " Netscape said to use Netscape Navigator"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 63.36,
+            "end": 66.56,
+            "text": " and Microsoft always said to use Internet Explorer."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 66.56,
+            "end": 69.28,
+            "text": " It was different that Internet Explorer was so defamed"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 69.28,
+            "end": 72.12,
+            "text": " that it had to make the Edge of Microsoft."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 72.12,
+            "end": 75.84,
+            "text": " Allegations are that Microsoft started working with the standard of JavaScript"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 75.84,
+            "end": 78.56,
+            "text": " by reverse-engineering Netscape."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 78.56,
+            "end": 83.0,
+            "text": " But in 1997, the first version of ECMA was released."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 83.0,
+            "end": 85.92,
+            "text": " ECMA or ACMIC standard ensures"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 86.0,
+            "end": 90.4,
+            "text": " that all the run-times of JavaScript are predictable."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 90.4,
+            "end": 94.0,
+            "text": " This will give the same code in different browsers"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 94.0,
+            "end": 96.16,
+            "text": " with a similar behavior."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 96.16,
+            "end": 98.4,
+            "text": " The extension of JavaScript is not .js,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 98.4,
+            "end": 101.92,
+            "text": " its extension is .mjs and .cjs."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 101.92,
+            "end": 104.8,
+            "text": " The name of the JavaScript beta release was called LifeScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 104.8,
+            "end": 107.8,
+            "text": " But finally, JavaScript was given its name."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 107.8,
+            "end": 111.76,
+            "text": " The reason for this was that Netscape was a big supporter of Java."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 111.76,
+            "end": 116.80000000000001,
+            "text": " Netscape named this language as JavaScript to market Java."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 116.80000000000001,
+            "end": 119.92,
+            "text": " At that time, Java was a trending programming language."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 119.92,
+            "end": 124.56,
+            "text": " Brandon Icke thought that Netscape's marketing ploy"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 124.56,
+            "end": 129.0,
+            "text": " is named as Java in the name of popular programming language."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 129.0,
+            "end": 131.24,
+            "text": " But finally, it was named JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 131.24,
+            "end": 134.0,
+            "text": " And yes, it still confuses programmers."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 134.0,
+            "end": 137.24,
+            "text": " Java and JavaScript are absolutely different programming languages."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 137.24,
+            "end": 139.64000000000001,
+            "text": " In 2009, a very amazing thing happened."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 139.64,
+            "end": 142.32,
+            "text": " Ryan Dalek, in C++ program,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 142.32,
+            "end": 146.11999999999998,
+            "text": " put a JavaScript engine called Chrome V8."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 146.11999999999998,
+            "end": 149.39999999999998,
+            "text": " Now, JavaScript can only be run outside the browser"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 149.39999999999998,
+            "end": 152.11999999999998,
+            "text": " not only on the client-side and browser."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 152.11999999999998,
+            "end": 153.88,
+            "text": " This is the way Node.js was established."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 153.88,
+            "end": 157.04,
+            "text": " Node.js has become a popular runtime."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 157.04,
+            "end": 159.32,
+            "text": " And in many other run-times,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 159.32,
+            "end": 162.76,
+            "text": " JavaScript can be run outside of browsers."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 162.76,
+            "end": 167.07999999999998,
+            "text": " This is how JavaScript was used outside the browser."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 167.08,
+            "end": 171.36,
+            "text": " And in 2018, Node.js started using millions of developers."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 171.36,
+            "end": 174.88000000000002,
+            "text": " Not only that, the NPMN Node package manager"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 174.88000000000002,
+            "end": 177.72000000000003,
+            "text": " holds the most packages in the world."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 177.72000000000003,
+            "end": 180.44,
+            "text": " A new version of JavaScript was introduced in 2015."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 180.44,
+            "end": 182.28,
+            "text": " It was a major change."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 182.28,
+            "end": 184.32000000000002,
+            "text": " It was known as ES6."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 184.32000000000002,
+            "end": 188.28,
+            "text": " And it introduced major syntactical changes."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 188.28,
+            "end": 190.28,
+            "text": " Some of them were ES6 modules,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 190.28,
+            "end": 191.64000000000001,
+            "text": " iterators,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 191.64000000000001,
+            "end": 192.76000000000002,
+            "text": " for-off loops,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 192.76000000000002,
+            "end": 194.44,
+            "text": " Python-style generators,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 194.44,
+            "end": 196.12,
+            "text": " letter-const keywords,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 196.16,
+            "end": 197.04,
+            "text": " promises,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 197.04,
+            "end": 198.16,
+            "text": " template-rittles,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 198.16,
+            "end": 198.88,
+            "text": " etc."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 198.88,
+            "end": 200.88,
+            "text": " So, this was the history of JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 200.88,
+            "end": 202.36,
+            "text": " Now, let's move on to the syntax."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 202.36,
+            "end": 205.52,
+            "text": " Let's take a closer look at the syntax of JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 205.52,
+            "end": 207.72,
+            "text": " To lock JavaScript in browsers,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 207.72,
+            "end": 209.08,
+            "text": " a console is provided."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 209.08,
+            "end": 210.08,
+            "text": " In this console,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 210.08,
+            "end": 211.92000000000002,
+            "text": " there are errors, warnings,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 211.92000000000002,
+            "end": 214.04000000000002,
+            "text": " and custom messages printed."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 214.04000000000002,
+            "end": 216.48000000000002,
+            "text": " To print anything in the browser,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 216.48000000000002,
+            "end": 218.68,
+            "text": " you can use console.lock."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 218.68,
+            "end": 219.92000000000002,
+            "text": " Comments are text-based,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 219.92000000000002,
+            "end": 222.28,
+            "text": " which are not parsed by JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 222.68,
+            "end": 226.28,
+            "text": " This is not considered by a valid code."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 226.28,
+            "end": 227.24,
+            "text": " In JavaScript,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 227.24,
+            "end": 230.12,
+            "text": " the syntax of writing a single line comment is like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 230.12,
+            "end": 233.44,
+            "text": " And the syntax of writing a multi-line comment is like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 233.44,
+            "end": 235.32,
+            "text": " You can declare variables"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 235.32,
+            "end": 238.24,
+            "text": " using the var, let, and const keyword."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 238.24,
+            "end": 240.04,
+            "text": " If you use the var keyword,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 240.04,
+            "end": 242.76,
+            "text": " then you can redeclare the variables."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 242.76,
+            "end": 244.68,
+            "text": " You can change the variables."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 244.68,
+            "end": 246.2,
+            "text": " If you use let,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 246.2,
+            "end": 248.44,
+            "text": " then you can't redeclare the variables."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 248.44,
+            "end": 251.48,
+            "text": " But you can update the variables like var."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 251.48,
+            "end": 253.35999999999999,
+            "text": " But if you use const,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 253.35999999999999,
+            "end": 254.51999999999998,
+            "text": " then it's a constant."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 254.51999999999998,
+            "end": 256.56,
+            "text": " You can't update the variable"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 256.56,
+            "end": 258.28,
+            "text": " and you can't redeclare it."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 258.28,
+            "end": 261.03999999999996,
+            "text": " Another difference between let and var is that"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 261.03999999999996,
+            "end": 265.36,
+            "text": " var initializes the initial value of the variable."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 265.36,
+            "end": 269.48,
+            "text": " But let initializes the initial value of the variable."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 269.48,
+            "end": 273.15999999999997,
+            "text": " You can use arithmetic operators in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 273.15999999999997,
+            "end": 275.08,
+            "text": " There are two types of data types in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 275.08,
+            "end": 276.68,
+            "text": " Primitive values and objects."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 276.68,
+            "end": 278.92,
+            "text": " Primitive values are immutable data"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 278.92,
+            "end": 281.64000000000004,
+            "text": " which is at the lowest level of this language."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 281.64000000000004,
+            "end": 284.24,
+            "text": " There are seven primitive data types in JavaScript"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 284.24,
+            "end": 286.12,
+            "text": " which are present on the screen."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 286.12,
+            "end": 288.16,
+            "text": " In JavaScript, you can create objects"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 288.16,
+            "end": 290.32,
+            "text": " in which you can write key value pairs."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 290.32,
+            "end": 291.92,
+            "text": " And in the object,"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 291.92,
+            "end": 294.56,
+            "text": " the syntax of accessing the keys is like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 294.56,
+            "end": 296.92,
+            "text": " You can change an object."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 296.92,
+            "end": 299.40000000000003,
+            "text": " You can use this type of syntax."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 299.40000000000003,
+            "end": 301.12,
+            "text": " And you can print an object."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 301.12,
+            "end": 303.36,
+            "text": " Using this type of syntax."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 303.36,
+            "end": 305.08000000000004,
+            "text": " You can create nested objects."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 305.08000000000004,
+            "end": 307.04,
+            "text": " You can put an object in the object."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 307.04,
+            "end": 309.24,
+            "text": " Using this type of syntax."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 309.24,
+            "end": 312.24,
+            "text": " You can use if else conditionals in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 312.24,
+            "end": 316.08000000000004,
+            "text": " You can put a condition in if which is true or false."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 316.08000000000004,
+            "end": 319.04,
+            "text": " If it is true, the code will be executed."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 319.04,
+            "end": 322.64000000000004,
+            "text": " If it is false, the code will be executed in else."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 322.64000000000004,
+            "end": 325.56,
+            "text": " If else, the syntax of writing is like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 325.56,
+            "end": 329.24,
+            "text": " And if else, something can be written in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 329.24,
+            "end": 332.68,
+            "text": " In JavaScript, there are switch case statements like conditionals."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 332.68,
+            "end": 335.52,
+            "text": " Which are effective in running some cases"
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 335.52,
+            "end": 338.04,
+            "text": " based on a variable key value."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 338.04,
+            "end": 341.68,
+            "text": " The switch case syntax is like this in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 341.68,
+            "end": 343.64,
+            "text": " There are many types of loops in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 343.64,
+            "end": 344.6,
+            "text": " There are for loops."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 344.6,
+            "end": 345.68,
+            "text": " There are for each loops."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 345.68,
+            "end": 346.92,
+            "text": " There are for off loops."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 346.92,
+            "end": 349.08,
+            "text": " There are do while loops and while loops."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 349.08,
+            "end": 351.28000000000003,
+            "text": " The syntax of for loop is like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 351.28000000000003,
+            "end": 354.36,
+            "text": " The syntax of for each loop is like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 354.36,
+            "end": 359.2,
+            "text": " And the syntax of for off loop is like this in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 359.2,
+            "end": 362.64,
+            "text": " Something can be made like this in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 362.76,
+            "end": 367.12,
+            "text": " And do while loop can be written in JavaScript like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 367.12,
+            "end": 371.03999999999996,
+            "text": " You can write functions in JavaScript to separate your logic."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 371.03999999999996,
+            "end": 373.32,
+            "text": " By using some of these syntaxes."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 373.32,
+            "end": 376.24,
+            "text": " These functions can be called like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 376.24,
+            "end": 378.8,
+            "text": " There is a concept of arrow functions in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 378.8,
+            "end": 383.47999999999996,
+            "text": " In which you can write functions in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 383.47999999999996,
+            "end": 385.88,
+            "text": " This is a very convenient syntax function."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 385.88,
+            "end": 390.68,
+            "text": " And along with that, there are some differences in normal JavaScript function."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 390.76,
+            "end": 393.8,
+            "text": " There are events in JavaScript which can be listened."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 393.8,
+            "end": 396.56,
+            "text": " Like if the user clicks on any element."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 396.56,
+            "end": 399.8,
+            "text": " Or if a user is defined by a custom event."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 399.8,
+            "end": 402.56,
+            "text": " You can write some code in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 402.56,
+            "end": 403.84000000000003,
+            "text": " Which will be executed."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 403.84000000000003,
+            "end": 406.72,
+            "text": " In this code, you can see that if you click on the button."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 406.72,
+            "end": 408.08,
+            "text": " Then it will print on the console."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 408.08,
+            "end": 408.8,
+            "text": " Happy birthday."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 408.8,
+            "end": 412.52,
+            "text": " You can make strings in JavaScript for this syntax."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 412.52,
+            "end": 414.24,
+            "text": " The important method of strings."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 414.24,
+            "end": 416.84000000000003,
+            "text": " And their uses are on your screen."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 416.84000000000003,
+            "end": 420.08,
+            "text": " You can use template literals in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 420.08,
+            "end": 422.64,
+            "text": " You can embed variables in a string."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 422.64,
+            "end": 425.35999999999996,
+            "text": " The syntax of template literals is like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 425.35999999999996,
+            "end": 430.0,
+            "text": " You can see that you can print the variable directly in a string."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 430.0,
+            "end": 432.4,
+            "text": " There are some methods of numbers in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 432.4,
+            "end": 434.2,
+            "text": " Which are on your screen."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 434.2,
+            "end": 435.88,
+            "text": " To make a collection of elements."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 435.88,
+            "end": 437.4,
+            "text": " You can use an array."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 437.4,
+            "end": 439.36,
+            "text": " Which is something like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 439.36,
+            "end": 441.0,
+            "text": " There are some important methods of array."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 441.0,
+            "end": 442.52,
+            "text": " Which are on your screen."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 442.52,
+            "end": 444.24,
+            "text": " There is a date object in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 444.24,
+            "end": 447.24,
+            "text": " Which helps you to represent the date."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 447.24,
+            "end": 450.64,
+            "text": " You can use the date object like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 450.64,
+            "end": 454.32,
+            "text": " You can find out from the help of JavaScript type of operator."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 454.32,
+            "end": 456.68,
+            "text": " What is the type of variable."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 456.68,
+            "end": 459.36,
+            "text": " The syntax of type of operator is something like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 459.36,
+            "end": 461.68,
+            "text": " There is a concept of hosting in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 461.68,
+            "end": 465.92,
+            "text": " In which the interpreter, variables, classes and functions."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 465.92,
+            "end": 467.44,
+            "text": " At the top of the code."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 467.44,
+            "end": 468.40000000000003,
+            "text": " Move it."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 468.40000000000003,
+            "end": 471.28000000000003,
+            "text": " This work is done by the interpreter code execution."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 471.28000000000003,
+            "end": 473.84000000000003,
+            "text": " JavaScript is an object oriented programming language."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 473.88,
+            "end": 477.28,
+            "text": " You can make classes in JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 477.28,
+            "end": 479.96,
+            "text": " You can invoke the constructor like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 479.96,
+            "end": 483.44,
+            "text": " And you can do inheritance in JavaScript like this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 483.44,
+            "end": 485.64,
+            "text": " In JavaScript, there is a disk keyword."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 485.64,
+            "end": 489.76,
+            "text": " Which is used to reference the current object."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 489.76,
+            "end": 492.2,
+            "text": " If you write something in the class."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 492.2,
+            "end": 495.03999999999996,
+            "text": " Then you are talking about the object from this."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 495.03999999999996,
+            "end": 496.52,
+            "text": " Which is being made right now."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 496.52,
+            "end": 498.0,
+            "text": " So this was the syntax of JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 498.0,
+            "end": 501.88,
+            "text": " I hope you have learned a lot from this video about JavaScript."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 501.92,
+            "end": 504.71999999999997,
+            "text": " I have made many courses on this channel."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 504.71999999999997,
+            "end": 505.92,
+            "text": " Along with that."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 505.92,
+            "end": 509.44,
+            "text": " I will give you a JavaScript cheat sheet in the description."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 509.44,
+            "end": 511.08,
+            "text": " That's all for now."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 511.08,
+            "end": 513.4399999999999,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "007",
+            "title": "JavaScript in 8 Minutes",
+            "start": 513.4399999999999,
+            "end": 516.0,
+            "text": " And I will see you next time."
+        }
+    ]
+}

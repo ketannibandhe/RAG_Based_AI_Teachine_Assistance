@@ -1,0 +1,621 @@
+{
+    "text": " A micro web framework of Flask is written in Python. This is because it doesn't need any tools or library to work. It has a minimal syntax and you can easily make web applications with it. It has no data abstraction, form validation, or any other complex ORM type. It doesn't have anything that makes it very minimal and easy to use. It doesn't mean that its possibilities are very limited. You can extend Flask using extensions. You can add data in database and form validation. There are many companies like Pinterest and LinkedIn that use Flask to make their internal tools. Flask was released in 2010 on 1st April. Its developer Armin Ronarcha, who used to work for Poco Group, made its development to the point that Flask is popular in 2020. Poco was a Python enthusiast group that was framed in 2004. Today, Ronarcha's development was a joke of April Fool. He played a prank of April Fool which was a serious idea. Today, Flask and I know Flask as a popular web framework. In 2016, Poco Group was dissolved and Flask's development was shifted to Palettes Project. Then, Flask became popular among Python enthusiasts. And the rest is history. As of October 2020, Flask became the most popular web framework on the second number after Jango. It can be made with the help of which, web applications can be made in Python. It is a huge achievement for a framework. In 2018, Flask was given the most popular web framework. It is another achievement for Flask. I am talking about Flask. It is a very special framework for me. I learned the first framework of my career from Flask. It made me an Indian Python lover. I personally made a lot of websites with it. I delivered to clients and earned a lot of money. That is why, Flask is a big place in my heart. This is the history of Flask. Why Flask was made? How Flask became a framework? Let's look at the syntax and Flask syntax. How is code written in it? To make a basic endpoint for Hello World, you can write this code. To run this code, you will have to use the app.run function. Which can be done with the help of this code. This application has app.run so it will run. You can make endpoints live with the help of Flask. Which will be seen in your browsers in this way. In this code, you will see Debug is equal to Truth. Which means that you will see Flask in the browser during development. You can not only render text, but also render an HTML template. In the Outermost directory of your Flask project, you can make a folder called Templates. After making this folder, you can render any templates in it. This code will be seen in the browser in this way. You can see that HTML template is being rendered here. Because we never write the front-end code in HTML templates. When it comes to templates, the name comes from the Ginger. You can see that Ginger is used in the templating syntax. Ginger is a templating language syntax. With this, you can write these templates programmatically. You can write the source code of the template in it. Which can be decoded in the HTML. With the help of Ginger, you can easily make variables in HTML. You can configure Ginger using Flask. To use for loops, if-else. In Ginger, there are many filters to format dates and many texts. In Outermost directory of your Flask, when you make a static folder, you can put any static file which your users can access through your website's endpoint. You can do this only when you want to distribute public CSS, public JavaScript, or any public file through your web server. In this way, you can make static and templates folders. You can also use your static files in your web route. Your URL will be available on the slash static file. You can use templates for Ginger templating. Like we saw a while ago. If you want to generate any URL of a file in Ginger, you can use the URL for syntax. This will generate a URL of your file. If your domain changes, then a URL will generate your Flask in your Ginger template. You can also use URL for syntax to enroute CSS. In Ginger, if-else can be used in this way. For loops can be used in this way. Flask is a very beautiful framework which supports template inheritance. To make template inheritance, you make a base template. You make templates using base template. For example, I will put my navbar and footer in my base. After that, I will make pages. I will populate the content between navbar and footer. This way, your base file will be visible. You can make a file using that file. This will inherit the base file and generate your markup. You can use block body and end block syntax to do all these things. I hope you understood the brief introduction of Flask. You can access Flask course in this channel. You can access my cheat sheet of Flask which will help you a lot if you want to start your journey as a Flask developer. That's all for now. Thank you so much for watching this video. I will see you next time.",
+    "chunks": [
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 0.0,
+            "end": 3.2,
+            "text": " A micro web framework of Flask is written in Python."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 3.2,
+            "end": 8.8,
+            "text": " This is because it doesn't need any tools or library to work."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 8.8,
+            "end": 14.6,
+            "text": " It has a minimal syntax and you can easily make web applications with it."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 14.6,
+            "end": 20.2,
+            "text": " It has no data abstraction, form validation, or any other complex ORM type."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 20.2,
+            "end": 25.0,
+            "text": " It doesn't have anything that makes it very minimal and easy to use."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 25.0,
+            "end": 29.1,
+            "text": " It doesn't mean that its possibilities are very limited."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 29.1,
+            "end": 32.7,
+            "text": " You can extend Flask using extensions."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 32.7,
+            "end": 38.900000000000006,
+            "text": " You can add data in database and form validation."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 38.900000000000006,
+            "end": 45.0,
+            "text": " There are many companies like Pinterest and LinkedIn that use Flask to make their internal tools."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 45.0,
+            "end": 49.5,
+            "text": " Flask was released in 2010 on 1st April."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 49.5,
+            "end": 53.8,
+            "text": " Its developer Armin Ronarcha, who used to work for Poco Group,"
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 53.8,
+            "end": 60.099999999999994,
+            "text": " made its development to the point that Flask is popular in 2020."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 60.099999999999994,
+            "end": 64.7,
+            "text": " Poco was a Python enthusiast group that was framed in 2004."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 64.7,
+            "end": 71.7,
+            "text": " Today, Ronarcha's development was a joke of April Fool."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 71.7,
+            "end": 77.1,
+            "text": " He played a prank of April Fool which was a serious idea."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 77.1,
+            "end": 81.6,
+            "text": " Today, Flask and I know Flask as a popular web framework."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 81.6,
+            "end": 88.39999999999999,
+            "text": " In 2016, Poco Group was dissolved and Flask's development was shifted to Palettes Project."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 88.39999999999999,
+            "end": 93.19999999999999,
+            "text": " Then, Flask became popular among Python enthusiasts."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 93.19999999999999,
+            "end": 94.6,
+            "text": " And the rest is history."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 94.6,
+            "end": 103.39999999999999,
+            "text": " As of October 2020, Flask became the most popular web framework on the second number after Jango."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 103.39999999999999,
+            "end": 107.1,
+            "text": " It can be made with the help of which, web applications can be made in Python."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 107.1,
+            "end": 110.39999999999999,
+            "text": " It is a huge achievement for a framework."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 110.4,
+            "end": 116.30000000000001,
+            "text": " In 2018, Flask was given the most popular web framework."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 116.30000000000001,
+            "end": 119.5,
+            "text": " It is another achievement for Flask."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 119.5,
+            "end": 123.80000000000001,
+            "text": " I am talking about Flask. It is a very special framework for me."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 123.80000000000001,
+            "end": 127.5,
+            "text": " I learned the first framework of my career from Flask."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 127.5,
+            "end": 129.8,
+            "text": " It made me an Indian Python lover."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 129.8,
+            "end": 132.5,
+            "text": " I personally made a lot of websites with it."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 132.5,
+            "end": 135.5,
+            "text": " I delivered to clients and earned a lot of money."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 135.5,
+            "end": 138.20000000000002,
+            "text": " That is why, Flask is a big place in my heart."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 138.29999999999998,
+            "end": 141.39999999999998,
+            "text": " This is the history of Flask. Why Flask was made?"
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 141.39999999999998,
+            "end": 143.1,
+            "text": " How Flask became a framework?"
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 143.1,
+            "end": 146.7,
+            "text": " Let's look at the syntax and Flask syntax."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 146.7,
+            "end": 148.7,
+            "text": " How is code written in it?"
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 148.7,
+            "end": 152.89999999999998,
+            "text": " To make a basic endpoint for Hello World, you can write this code."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 152.89999999999998,
+            "end": 157.6,
+            "text": " To run this code, you will have to use the app.run function."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 157.6,
+            "end": 160.29999999999998,
+            "text": " Which can be done with the help of this code."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 160.29999999999998,
+            "end": 163.7,
+            "text": " This application has app.run so it will run."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 163.79999999999998,
+            "end": 168.6,
+            "text": " You can make endpoints live with the help of Flask."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 168.6,
+            "end": 172.0,
+            "text": " Which will be seen in your browsers in this way."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 172.0,
+            "end": 174.39999999999998,
+            "text": " In this code, you will see Debug is equal to Truth."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 174.39999999999998,
+            "end": 179.39999999999998,
+            "text": " Which means that you will see Flask in the browser during development."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 179.39999999999998,
+            "end": 183.79999999999998,
+            "text": " You can not only render text, but also render an HTML template."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 183.79999999999998,
+            "end": 188.89999999999998,
+            "text": " In the Outermost directory of your Flask project, you can make a folder called Templates."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 189.0,
+            "end": 194.8,
+            "text": " After making this folder, you can render any templates in it."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 194.8,
+            "end": 198.6,
+            "text": " This code will be seen in the browser in this way."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 198.6,
+            "end": 203.0,
+            "text": " You can see that HTML template is being rendered here."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 203.0,
+            "end": 207.3,
+            "text": " Because we never write the front-end code in HTML templates."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 207.3,
+            "end": 210.6,
+            "text": " When it comes to templates, the name comes from the Ginger."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 210.6,
+            "end": 214.1,
+            "text": " You can see that Ginger is used in the templating syntax."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 214.1,
+            "end": 216.6,
+            "text": " Ginger is a templating language syntax."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 216.6,
+            "end": 220.7,
+            "text": " With this, you can write these templates programmatically."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 220.7,
+            "end": 223.29999999999998,
+            "text": " You can write the source code of the template in it."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 223.29999999999998,
+            "end": 226.79999999999998,
+            "text": " Which can be decoded in the HTML."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 226.79999999999998,
+            "end": 231.5,
+            "text": " With the help of Ginger, you can easily make variables in HTML."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 231.5,
+            "end": 234.7,
+            "text": " You can configure Ginger using Flask."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 234.7,
+            "end": 237.5,
+            "text": " To use for loops, if-else."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 237.5,
+            "end": 243.9,
+            "text": " In Ginger, there are many filters to format dates and many texts."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 244.0,
+            "end": 248.5,
+            "text": " In Outermost directory of your Flask, when you make a static folder,"
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 248.5,
+            "end": 256.0,
+            "text": " you can put any static file which your users can access through your website's endpoint."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 256.0,
+            "end": 263.5,
+            "text": " You can do this only when you want to distribute public CSS, public JavaScript, or any public file through your web server."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 263.5,
+            "end": 266.6,
+            "text": " In this way, you can make static and templates folders."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 266.70000000000005,
+            "end": 270.70000000000005,
+            "text": " You can also use your static files in your web route."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 270.70000000000005,
+            "end": 275.20000000000005,
+            "text": " Your URL will be available on the slash static file."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 275.20000000000005,
+            "end": 278.70000000000005,
+            "text": " You can use templates for Ginger templating."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 278.70000000000005,
+            "end": 282.0,
+            "text": " Like we saw a while ago."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 282.0,
+            "end": 289.40000000000003,
+            "text": " If you want to generate any URL of a file in Ginger, you can use the URL for syntax."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 289.40000000000003,
+            "end": 294.5,
+            "text": " This will generate a URL of your file."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 294.5,
+            "end": 301.1,
+            "text": " If your domain changes, then a URL will generate your Flask in your Ginger template."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 301.1,
+            "end": 305.8,
+            "text": " You can also use URL for syntax to enroute CSS."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 305.8,
+            "end": 309.3,
+            "text": " In Ginger, if-else can be used in this way."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 309.3,
+            "end": 313.3,
+            "text": " For loops can be used in this way."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 313.3,
+            "end": 318.3,
+            "text": " Flask is a very beautiful framework which supports template inheritance."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 318.3,
+            "end": 322.3,
+            "text": " To make template inheritance, you make a base template."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 322.3,
+            "end": 327.7,
+            "text": " You make templates using base template."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 327.7,
+            "end": 331.1,
+            "text": " For example, I will put my navbar and footer in my base."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 331.1,
+            "end": 333.5,
+            "text": " After that, I will make pages."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 333.5,
+            "end": 338.40000000000003,
+            "text": " I will populate the content between navbar and footer."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 338.40000000000003,
+            "end": 340.8,
+            "text": " This way, your base file will be visible."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 340.8,
+            "end": 345.7,
+            "text": " You can make a file using that file."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 345.8,
+            "end": 350.5,
+            "text": " This will inherit the base file and generate your markup."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 350.5,
+            "end": 355.7,
+            "text": " You can use block body and end block syntax to do all these things."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 355.7,
+            "end": 360.59999999999997,
+            "text": " I hope you understood the brief introduction of Flask."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 360.59999999999997,
+            "end": 363.09999999999997,
+            "text": " You can access Flask course in this channel."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 363.09999999999997,
+            "end": 371.5,
+            "text": " You can access my cheat sheet of Flask which will help you a lot if you want to start your journey as a Flask developer."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 371.5,
+            "end": 373.2,
+            "text": " That's all for now."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 373.2,
+            "end": 375.3,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "008",
+            "title": "Flask in 6 Minutes",
+            "start": 375.3,
+            "end": 377.7,
+            "text": " I will see you next time."
+        }
+    ]
+}

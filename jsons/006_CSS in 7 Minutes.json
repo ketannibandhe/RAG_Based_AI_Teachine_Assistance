@@ -1,0 +1,803 @@
+{
+    "text": " We all know that CSS stands for Cascading Style Sheets CSS was created for this purpose How to style and add beauty to HTML What will be the color of the website What will be the background What will be the border color What kind of color scheme What kind of design will be designed through CSS in the website HTML was never designed to be used for styling HTML was always designed to create a structured web page It was also designed by Jagatim Berners Lee He never thought that a web page would be more useful for creating beauty CSS solved a big problem HTML creates a skeleton of the web page And as a separate language, CSS works to design the web page and to create its beauty In HTML 3.2, there were some tags like color and font They created a lot of problems among web developers Because they were using all these tags for styling different pages This problem was very big because the consistency was compromised While understanding this problem, Hakom Vium Lai wrote an email to W3C He told in his email that we are giving a proposal In which CSS can be used as a separate language to style web pages And HTML will be responsible solely to create a structure of a page He supported this proposal with Tim Berners Lee and Zoro Shoro He also supported Robert Kailu who said that yes, the word Hakom is absolutely right CSS should be made as a separate language And finally W3C started working on these things Hakom Vium Lai did another great job He implemented this proposal in the arena browser He showed that CSS can be used as a separate language And HTML will be solely responsible for the structure of a web page Then how will it feel, how will the web page look, how will the user experience be By integrating CSS in the arena browser, their proposal became even stronger And W3C started working on the CSS specifications From 1994 to 1996, CSS1 was born And it was made as a separate language to style web pages This success brought Hakom Vium Lai and Tim Berners Lee's confidence Increased a lot, which he started working on CSS In other versions of CSS, he started adding more features He started taking feedback from people about the problems What are they facing when they are using CSS And he finalized CSS2 in 1997 Finally, after 10 years, CSS3's development started getting stronger And he added more features like 3D transforms, translates Very complex graphic related functions, etc. in CSS The 20 years of CSS page of W3C is a good example of CSS history Because it starts with Hakom's email If you scroll up, you will get to see the latest development of CSS in order of time So this was the history of CSS, now let's talk about the syntax After the syntax, CSS works on simple syntax You give some selectors, they can be tag, class, IDs, combination And once you have given the selector, you define some styles of the selector Because in the HTML page, it is attached to all the selectors For example, if I want to bold all the headings, I can use this type of syntax Using this type of syntax, I can use the background of all the elements of the BG Blue classes We usually use simple selectors to make our websites But you can use many different selectors that CSS presents There are three ways to add CSS to your page External CSS, Inline CSS, and Internal CSS External CSS is the most popular way to use CSS In which you make an external style sheet with a .css extension And it is linked to HTML with a link tag In Inline CSS, you use the style attribute in HTML elements and write CSS in it In Internal CSS, you define CSS rules in style tags You can use any of these three ways to apply CSS You can customize any web page font properties For example, you can change the font color, you can change the font family You can make the font as a bold You can use these types of syntax to do all these things You can use any text alignment, spacing, and decoration to change this syntax There are background properties in CSS You can customize using this syntax You can add border in your page, you can define the thickness of the border You can define the color of the border Using these types of syntax CSS has a concept of a box model Box model means a container that wraps your HTML elements There are three margins, padding and border You can change your box model using these types of CSS syntax In CSS, you can use colors to show your content in different colors You can use these types of syntax to use colors In CSS, there are some rules to style the tables You can change some of these types of syntax You can style your tables You can use different positioning like absolute, relative, and sticky Using these types of syntax In CSS 3, you can use animations and transitions to create very good effects Using these types of syntax You can use transitions Transitions means when you switch from one property to another Then a very smooth switch will happen Your property won't change directly from 0 to 30 Your property will change gradually from 0 to 30 You can use animations in CSS You can make animations in this way In CSS, there is a concept of a flex box A very cool concept of a flex box It helps you to align your elements in your web page If you want all your contents to be centered Or if you want an element to be centered on the left and right side Then you can use a flex box The flex box syntax is like this Using some properties You can use a flex box The flex box is very similar to CSS Grid It shows your content inside a grid layout You can use some syntax and use a grid in CSS These were some of the CSS properties I hope you enjoyed this video I will pin some CSS courses and CSS cheatsheet in the description below You will get them That's all for now Thank you so much for watching this video And I will see you next time",
+    "chunks": [
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 0.0,
+            "end": 3.84,
+            "text": " We all know that CSS stands for Cascading Style Sheets"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 3.84,
+            "end": 5.84,
+            "text": " CSS was created for this purpose"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 5.84,
+            "end": 9.64,
+            "text": " How to style and add beauty to HTML"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 9.64,
+            "end": 11.24,
+            "text": " What will be the color of the website"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 11.24,
+            "end": 12.36,
+            "text": " What will be the background"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 12.36,
+            "end": 13.68,
+            "text": " What will be the border color"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 13.68,
+            "end": 15.88,
+            "text": " What kind of color scheme"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 15.88,
+            "end": 20.48,
+            "text": " What kind of design will be designed through CSS in the website"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 20.48,
+            "end": 24.96,
+            "text": " HTML was never designed to be used for styling"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 24.96,
+            "end": 29.560000000000002,
+            "text": " HTML was always designed to create a structured web page"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 29.56,
+            "end": 33.08,
+            "text": " It was also designed by Jagatim Berners Lee"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 33.08,
+            "end": 39.0,
+            "text": " He never thought that a web page would be more useful for creating beauty"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 39.0,
+            "end": 41.44,
+            "text": " CSS solved a big problem"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 41.44,
+            "end": 43.879999999999995,
+            "text": " HTML creates a skeleton of the web page"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 43.879999999999995,
+            "end": 50.04,
+            "text": " And as a separate language, CSS works to design the web page and to create its beauty"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 50.04,
+            "end": 53.72,
+            "text": " In HTML 3.2, there were some tags like color and font"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 53.72,
+            "end": 56.599999999999994,
+            "text": " They created a lot of problems among web developers"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 56.6,
+            "end": 64.16,
+            "text": " Because they were using all these tags for styling different pages"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 64.16,
+            "end": 69.16,
+            "text": " This problem was very big because the consistency was compromised"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 69.16,
+            "end": 74.72,
+            "text": " While understanding this problem, Hakom Vium Lai wrote an email to W3C"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 74.72,
+            "end": 79.36,
+            "text": " He told in his email that we are giving a proposal"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 79.36,
+            "end": 85.28,
+            "text": " In which CSS can be used as a separate language to style web pages"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 85.28,
+            "end": 90.08,
+            "text": " And HTML will be responsible solely to create a structure of a page"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 90.08,
+            "end": 94.24000000000001,
+            "text": " He supported this proposal with Tim Berners Lee and Zoro Shoro"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 94.24000000000001,
+            "end": 99.8,
+            "text": " He also supported Robert Kailu who said that yes, the word Hakom is absolutely right"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 99.8,
+            "end": 102.72,
+            "text": " CSS should be made as a separate language"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 102.72,
+            "end": 107.76,
+            "text": " And finally W3C started working on these things"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 107.76,
+            "end": 110.64,
+            "text": " Hakom Vium Lai did another great job"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 110.64,
+            "end": 115.8,
+            "text": " He implemented this proposal in the arena browser"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 115.8,
+            "end": 119.8,
+            "text": " He showed that CSS can be used as a separate language"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 119.8,
+            "end": 124.12,
+            "text": " And HTML will be solely responsible for the structure of a web page"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 124.12,
+            "end": 128.84,
+            "text": " Then how will it feel, how will the web page look, how will the user experience be"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 128.84,
+            "end": 134.76,
+            "text": " By integrating CSS in the arena browser, their proposal became even stronger"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 134.76,
+            "end": 138.68,
+            "text": " And W3C started working on the CSS specifications"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 138.72,
+            "end": 145.0,
+            "text": " From 1994 to 1996, CSS1 was born"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 145.0,
+            "end": 149.32,
+            "text": " And it was made as a separate language to style web pages"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 149.32,
+            "end": 153.84,
+            "text": " This success brought Hakom Vium Lai and Tim Berners Lee's confidence"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 153.84,
+            "end": 157.8,
+            "text": " Increased a lot, which he started working on CSS"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 157.8,
+            "end": 161.96,
+            "text": " In other versions of CSS, he started adding more features"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 161.96,
+            "end": 165.32,
+            "text": " He started taking feedback from people about the problems"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 165.32,
+            "end": 168.20000000000002,
+            "text": " What are they facing when they are using CSS"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 168.2,
+            "end": 171.83999999999997,
+            "text": " And he finalized CSS2 in 1997"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 171.83999999999997,
+            "end": 176.56,
+            "text": " Finally, after 10 years, CSS3's development started getting stronger"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 176.56,
+            "end": 181.44,
+            "text": " And he added more features like 3D transforms, translates"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 181.44,
+            "end": 186.67999999999998,
+            "text": " Very complex graphic related functions, etc. in CSS"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 186.67999999999998,
+            "end": 192.04,
+            "text": " The 20 years of CSS page of W3C is a good example of CSS history"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 192.04,
+            "end": 194.76,
+            "text": " Because it starts with Hakom's email"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 194.76,
+            "end": 201.28,
+            "text": " If you scroll up, you will get to see the latest development of CSS in order of time"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 201.28,
+            "end": 204.72,
+            "text": " So this was the history of CSS, now let's talk about the syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 204.72,
+            "end": 209.51999999999998,
+            "text": " After the syntax, CSS works on simple syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 209.51999999999998,
+            "end": 216.51999999999998,
+            "text": " You give some selectors, they can be tag, class, IDs, combination"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 216.51999999999998,
+            "end": 221.04,
+            "text": " And once you have given the selector, you define some styles of the selector"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 221.04,
+            "end": 225.32,
+            "text": " Because in the HTML page, it is attached to all the selectors"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 225.32,
+            "end": 230.79999999999998,
+            "text": " For example, if I want to bold all the headings, I can use this type of syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 230.79999999999998,
+            "end": 237.35999999999999,
+            "text": " Using this type of syntax, I can use the background of all the elements of the BG Blue classes"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 237.35999999999999,
+            "end": 241.07999999999998,
+            "text": " We usually use simple selectors to make our websites"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 241.07999999999998,
+            "end": 246.64,
+            "text": " But you can use many different selectors that CSS presents"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 246.64,
+            "end": 249.16,
+            "text": " There are three ways to add CSS to your page"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 249.16,
+            "end": 252.44,
+            "text": " External CSS, Inline CSS, and Internal CSS"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 252.44,
+            "end": 256.36,
+            "text": " External CSS is the most popular way to use CSS"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 256.36,
+            "end": 260.64,
+            "text": " In which you make an external style sheet with a .css extension"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 260.64,
+            "end": 263.88,
+            "text": " And it is linked to HTML with a link tag"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 263.88,
+            "end": 270.64,
+            "text": " In Inline CSS, you use the style attribute in HTML elements and write CSS in it"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 270.64,
+            "end": 275.12,
+            "text": " In Internal CSS, you define CSS rules in style tags"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 275.12,
+            "end": 279.32,
+            "text": " You can use any of these three ways to apply CSS"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 279.32,
+            "end": 282.68,
+            "text": " You can customize any web page font properties"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 282.68,
+            "end": 286.8,
+            "text": " For example, you can change the font color, you can change the font family"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 286.8,
+            "end": 289.56,
+            "text": " You can make the font as a bold"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 289.56,
+            "end": 293.32,
+            "text": " You can use these types of syntax to do all these things"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 293.32,
+            "end": 298.84000000000003,
+            "text": " You can use any text alignment, spacing, and decoration to change this syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 298.84000000000003,
+            "end": 301.4,
+            "text": " There are background properties in CSS"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 301.4,
+            "end": 305.44,
+            "text": " You can customize using this syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 305.44,
+            "end": 309.03999999999996,
+            "text": " You can add border in your page, you can define the thickness of the border"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 309.03999999999996,
+            "end": 310.88,
+            "text": " You can define the color of the border"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 310.88,
+            "end": 313.03999999999996,
+            "text": " Using these types of syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 313.03999999999996,
+            "end": 315.2,
+            "text": " CSS has a concept of a box model"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 315.2,
+            "end": 318.59999999999997,
+            "text": " Box model means a container that wraps your HTML elements"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 318.59999999999997,
+            "end": 321.08,
+            "text": " There are three margins, padding and border"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 321.08,
+            "end": 325.56,
+            "text": " You can change your box model using these types of CSS syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 325.64,
+            "end": 332.0,
+            "text": " In CSS, you can use colors to show your content in different colors"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 332.0,
+            "end": 335.48,
+            "text": " You can use these types of syntax to use colors"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 335.48,
+            "end": 338.44,
+            "text": " In CSS, there are some rules to style the tables"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 338.44,
+            "end": 341.12,
+            "text": " You can change some of these types of syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 341.12,
+            "end": 342.88,
+            "text": " You can style your tables"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 342.88,
+            "end": 347.44,
+            "text": " You can use different positioning like absolute, relative, and sticky"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 347.44,
+            "end": 349.56,
+            "text": " Using these types of syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 349.56,
+            "end": 354.48,
+            "text": " In CSS 3, you can use animations and transitions to create very good effects"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 354.56,
+            "end": 356.68,
+            "text": " Using these types of syntax"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 356.68,
+            "end": 358.64000000000004,
+            "text": " You can use transitions"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 358.64000000000004,
+            "end": 361.92,
+            "text": " Transitions means when you switch from one property to another"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 361.92,
+            "end": 364.64000000000004,
+            "text": " Then a very smooth switch will happen"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 364.64000000000004,
+            "end": 369.04,
+            "text": " Your property won't change directly from 0 to 30"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 369.04,
+            "end": 373.12,
+            "text": " Your property will change gradually from 0 to 30"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 373.12,
+            "end": 376.24,
+            "text": " You can use animations in CSS"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 376.24,
+            "end": 378.72,
+            "text": " You can make animations in this way"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 378.72,
+            "end": 380.72,
+            "text": " In CSS, there is a concept of a flex box"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 380.72,
+            "end": 382.72,
+            "text": " A very cool concept of a flex box"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 383.68,
+            "end": 390.16,
+            "text": " It helps you to align your elements in your web page"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 390.16,
+            "end": 392.88000000000005,
+            "text": " If you want all your contents to be centered"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 392.88000000000005,
+            "end": 396.56,
+            "text": " Or if you want an element to be centered on the left and right side"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 396.56,
+            "end": 398.56,
+            "text": " Then you can use a flex box"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 398.56,
+            "end": 400.72,
+            "text": " The flex box syntax is like this"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 400.72,
+            "end": 402.48,
+            "text": " Using some properties"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 402.48,
+            "end": 404.48,
+            "text": " You can use a flex box"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 404.48,
+            "end": 407.20000000000005,
+            "text": " The flex box is very similar to CSS Grid"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 407.20000000000005,
+            "end": 410.32000000000005,
+            "text": " It shows your content inside a grid layout"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 410.4,
+            "end": 414.8,
+            "text": " You can use some syntax and use a grid in CSS"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 414.8,
+            "end": 416.8,
+            "text": " These were some of the CSS properties"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 416.8,
+            "end": 418.8,
+            "text": " I hope you enjoyed this video"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 418.8,
+            "end": 423.12,
+            "text": " I will pin some CSS courses and CSS cheatsheet in the description below"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 423.12,
+            "end": 424.32,
+            "text": " You will get them"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 424.32,
+            "end": 426.15999999999997,
+            "text": " That's all for now"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 426.15999999999997,
+            "end": 428.15999999999997,
+            "text": " Thank you so much for watching this video"
+        },
+        {
+            "number": "006",
+            "title": "CSS in 7 Minutes",
+            "start": 428.15999999999997,
+            "end": 431.12,
+            "text": " And I will see you next time"
+        }
+    ]
+}

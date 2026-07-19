@@ -1,0 +1,530 @@
+{
+    "text": " Next is a very amazing React framework, which is maintained by a company called Versal. It is mainly used on SEO-friendly websites. It is used by companies like Netflix, GitHub, Uber and Starbucks. When React is already so popular, why do all these companies use Next? Let's find out. A typical React application is rendered on the client side. That is, HTML, CSS and JavaScript are downloaded through the browser. After that, JavaScript is taken over and renders the entire page. This gives the browser a bundle of information. After that, all the content, assets, and blog posts are downloaded. All this is done through JavaScript. This approach is very good in listening, but there are some downsides to this approach. The biggest downside is that it is not so friendly. Because, bots like Google cannot index such websites. Also, talk about social media bots like Facebook, Google, Twitter. You must have seen many times that you share social media posts with your friends. So, there is a preview image and a preview text. Ahead of time, without visiting the page, these social media bots read your page content. Now, all the content in React is populated through JavaScript. So, JavaScript cannot be executed because social media bots cannot generate such previews. So, using React application like this, the search rankings become very bad. The reason for this is that the first contextual paint takes a lot of time to arrive. And this core web vitals are not good as per the website. It does not give a good user experience. NextJS solves this big problem by introducing page building strategies. NextJS works on a simple principle that whatever data you get in your browser, there will already be content in it. That is, the main content will not be fetched through JavaScript. For a block, the main content is its preview image and post content. So, this content will already generate and come from the server. Or it will already be built and cached through CDN. Not only this, there are many amazing built-in features in NextJS like file-based routing. File-based routing means that you can simply create files in your source code. And after creating these files, the UL structure of your users will be based on these files. For example, if I have created an index.js and a block.js component in my pages folder, and a contact.js component, then whenever I visit a blog, slash contact, or a home page website, all these React components will be able to see me by default. I do not need to use any external router. Typically, this work is done through a React router DOM package, which is a little bit of a development effort. Along with this, there are many built-in utilities in NextJS to structure image optimization and content properly. Now let's talk about the most important feature of NextJS, which is page building strategies. The first strategy in page building strategies is static site generation. In this, it is that NextJS converts your entire site to a static site beforehand. For example, if you have a blog with 1000 posts, then your 1000 posts will be converted to a static website. This will allow you to read its delivery faster, social media boards, and search engine boards well. To do this, all the pages can implement a method called getStaticProps, which will return some of the props that will be passed to that page. Whenever you export and try to build your entire website, then your entire NextJS website, which uses React components, will be converted to a static site, which you can cache through a CDN. That is, your content delivery will be very fast. The difference between a CDN and a DPS is that the CDN is optimized for content delivery, which means that your users will get very fast page speeds. But this strategy is good for only those sites where data is not often changed. If your data changes very quickly, then you can use another strategy, another page building strategy, which is server-side rendering. In server-side rendering, each page can implement a get server-side props method. After implementing this, the props resulting in a fetch request can be sent to the get server-side props. You can get the data from fetch API and pass the same component as props. By doing this, whenever a user will come to your page, then it will get a static page after all the work done on the server itself. The user will feel that your site is giving static HTML, but in reality, your site is working on the server to fetch your content from the database. So, the user and social media bots and search engine bots will get the things they want, which they are happy with and which your rankings are good. Along with that, your user will also get satisfaction because your core web vitals will be very good. The most contextual paint will be very less, and because your content is changing very quickly, then all that change will be seen on the fly. If we talk about the static site generation, then until you build your site again, you will not get updated content. But by using this strategy, you will get an updated content. If you want your content to be refreshed, and if you want to build a static site, then you can use the page building strategy between these two, in which you can pass a revalidated key in the static props. By doing this, whenever a request will come on your server, then your website will be rebuilt again after a certain period of time. I hope I have explained to you what is the next JS and how it makes React powers even better. You people should definitely try the next JS, its new version has been released and it is a free and open source. It is a very amazing framework. It has a Rust compiler in its new version, which makes it faster and people are more preferring to use it on this day. I hope you have learnt something new from this video. Thank you so much for watching this video and I will see you next time. .",
+    "chunks": [
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 0.0,
+            "end": 6.4,
+            "text": " Next is a very amazing React framework, which is maintained by a company called Versal."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 6.4,
+            "end": 10.4,
+            "text": " It is mainly used on SEO-friendly websites."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 10.4,
+            "end": 14.6,
+            "text": " It is used by companies like Netflix, GitHub, Uber and Starbucks."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 14.6,
+            "end": 19.6,
+            "text": " When React is already so popular, why do all these companies use Next?"
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 19.6,
+            "end": 20.6,
+            "text": " Let's find out."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 20.6,
+            "end": 23.6,
+            "text": " A typical React application is rendered on the client side."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 23.6,
+            "end": 28.400000000000002,
+            "text": " That is, HTML, CSS and JavaScript are downloaded through the browser."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 28.4,
+            "end": 32.199999999999996,
+            "text": " After that, JavaScript is taken over and renders the entire page."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 32.199999999999996,
+            "end": 34.199999999999996,
+            "text": " This gives the browser a bundle of information."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 34.199999999999996,
+            "end": 42.4,
+            "text": " After that, all the content, assets, and blog posts are downloaded."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 42.4,
+            "end": 44.599999999999994,
+            "text": " All this is done through JavaScript."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 44.599999999999994,
+            "end": 48.2,
+            "text": " This approach is very good in listening, but there are some downsides to this approach."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 48.2,
+            "end": 51.4,
+            "text": " The biggest downside is that it is not so friendly."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 51.4,
+            "end": 56.0,
+            "text": " Because, bots like Google cannot index such websites."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 56.0,
+            "end": 59.8,
+            "text": " Also, talk about social media bots like Facebook, Google, Twitter."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 59.8,
+            "end": 65.2,
+            "text": " You must have seen many times that you share social media posts with your friends."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 65.2,
+            "end": 68.6,
+            "text": " So, there is a preview image and a preview text."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 68.6,
+            "end": 74.2,
+            "text": " Ahead of time, without visiting the page, these social media bots read your page content."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 74.2,
+            "end": 77.2,
+            "text": " Now, all the content in React is populated through JavaScript."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 77.2,
+            "end": 84.4,
+            "text": " So, JavaScript cannot be executed because social media bots cannot generate such previews."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 84.4,
+            "end": 89.4,
+            "text": " So, using React application like this, the search rankings become very bad."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 89.4,
+            "end": 94.4,
+            "text": " The reason for this is that the first contextual paint takes a lot of time to arrive."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 94.4,
+            "end": 97.4,
+            "text": " And this core web vitals are not good as per the website."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 97.4,
+            "end": 99.4,
+            "text": " It does not give a good user experience."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 99.4,
+            "end": 104.4,
+            "text": " NextJS solves this big problem by introducing page building strategies."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 104.4,
+            "end": 108.4,
+            "text": " NextJS works on a simple principle that whatever data you get in your browser,"
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 108.4,
+            "end": 110.4,
+            "text": " there will already be content in it."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 110.4,
+            "end": 114.4,
+            "text": " That is, the main content will not be fetched through JavaScript."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 114.4,
+            "end": 118.4,
+            "text": " For a block, the main content is its preview image and post content."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 118.4,
+            "end": 121.4,
+            "text": " So, this content will already generate and come from the server."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 121.4,
+            "end": 125.4,
+            "text": " Or it will already be built and cached through CDN."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 125.4,
+            "end": 131.4,
+            "text": " Not only this, there are many amazing built-in features in NextJS like file-based routing."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 131.4,
+            "end": 136.4,
+            "text": " File-based routing means that you can simply create files in your source code."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 136.4,
+            "end": 142.4,
+            "text": " And after creating these files, the UL structure of your users will be based on these files."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 142.4,
+            "end": 149.4,
+            "text": " For example, if I have created an index.js and a block.js component in my pages folder,"
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 149.4,
+            "end": 157.4,
+            "text": " and a contact.js component, then whenever I visit a blog, slash contact, or a home page website,"
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 157.4,
+            "end": 161.4,
+            "text": " all these React components will be able to see me by default."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 161.4,
+            "end": 164.4,
+            "text": " I do not need to use any external router."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 164.4,
+            "end": 170.4,
+            "text": " Typically, this work is done through a React router DOM package, which is a little bit of a development effort."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 170.4,
+            "end": 178.4,
+            "text": " Along with this, there are many built-in utilities in NextJS to structure image optimization and content properly."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 178.4,
+            "end": 183.4,
+            "text": " Now let's talk about the most important feature of NextJS, which is page building strategies."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 183.4,
+            "end": 187.4,
+            "text": " The first strategy in page building strategies is static site generation."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 187.4,
+            "end": 192.4,
+            "text": " In this, it is that NextJS converts your entire site to a static site beforehand."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 192.4,
+            "end": 202.4,
+            "text": " For example, if you have a blog with 1000 posts, then your 1000 posts will be converted to a static website."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 202.4,
+            "end": 209.4,
+            "text": " This will allow you to read its delivery faster, social media boards, and search engine boards well."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 209.4,
+            "end": 219.4,
+            "text": " To do this, all the pages can implement a method called getStaticProps, which will return some of the props that will be passed to that page."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 219.4,
+            "end": 231.4,
+            "text": " Whenever you export and try to build your entire website, then your entire NextJS website, which uses React components,"
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 231.4,
+            "end": 237.4,
+            "text": " will be converted to a static site, which you can cache through a CDN."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 237.4,
+            "end": 239.4,
+            "text": " That is, your content delivery will be very fast."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 239.4,
+            "end": 245.4,
+            "text": " The difference between a CDN and a DPS is that the CDN is optimized for content delivery,"
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 245.4,
+            "end": 248.4,
+            "text": " which means that your users will get very fast page speeds."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 248.4,
+            "end": 254.4,
+            "text": " But this strategy is good for only those sites where data is not often changed."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 254.4,
+            "end": 264.4,
+            "text": " If your data changes very quickly, then you can use another strategy, another page building strategy, which is server-side rendering."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 264.4,
+            "end": 270.4,
+            "text": " In server-side rendering, each page can implement a get server-side props method."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 270.4,
+            "end": 279.4,
+            "text": " After implementing this, the props resulting in a fetch request can be sent to the get server-side props."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 279.4,
+            "end": 285.4,
+            "text": " You can get the data from fetch API and pass the same component as props."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 285.4,
+            "end": 294.4,
+            "text": " By doing this, whenever a user will come to your page, then it will get a static page after all the work done on the server itself."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 294.4,
+            "end": 305.4,
+            "text": " The user will feel that your site is giving static HTML, but in reality, your site is working on the server to fetch your content from the database."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 305.4,
+            "end": 311.4,
+            "text": " So, the user and social media bots and search engine bots will get the things they want,"
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 311.4,
+            "end": 315.4,
+            "text": " which they are happy with and which your rankings are good."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 315.4,
+            "end": 322.4,
+            "text": " Along with that, your user will also get satisfaction because your core web vitals will be very good."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 322.4,
+            "end": 328.4,
+            "text": " The most contextual paint will be very less, and because your content is changing very quickly,"
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 328.4,
+            "end": 332.4,
+            "text": " then all that change will be seen on the fly."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 332.4,
+            "end": 338.4,
+            "text": " If we talk about the static site generation, then until you build your site again, you will not get updated content."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 338.4,
+            "end": 343.4,
+            "text": " But by using this strategy, you will get an updated content."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 343.4,
+            "end": 350.4,
+            "text": " If you want your content to be refreshed, and if you want to build a static site,"
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 350.4,
+            "end": 358.4,
+            "text": " then you can use the page building strategy between these two, in which you can pass a revalidated key in the static props."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 358.4,
+            "end": 366.4,
+            "text": " By doing this, whenever a request will come on your server, then your website will be rebuilt again after a certain period of time."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 366.4,
+            "end": 373.4,
+            "text": " I hope I have explained to you what is the next JS and how it makes React powers even better."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 373.4,
+            "end": 379.4,
+            "text": " You people should definitely try the next JS, its new version has been released and it is a free and open source."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 379.4,
+            "end": 381.4,
+            "text": " It is a very amazing framework."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 381.4,
+            "end": 389.4,
+            "text": " It has a Rust compiler in its new version, which makes it faster and people are more preferring to use it on this day."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 389.4,
+            "end": 392.4,
+            "text": " I hope you have learnt something new from this video."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 392.4,
+            "end": 397.4,
+            "text": " Thank you so much for watching this video and I will see you next time."
+        },
+        {
+            "number": "010",
+            "title": "NextJs in 7 Minutes",
+            "start": 409.4,
+            "end": 410.4,
+            "text": " ."
+        }
+    ]
+}
